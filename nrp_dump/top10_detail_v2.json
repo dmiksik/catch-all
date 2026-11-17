@@ -6697,18 +6697,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 101,
-        "unique_views": 87,
-        "downloads": 942,
-        "unique_downloads": 378,
-        "data_volume": 7946178638805.0
+        "views": 108,
+        "unique_views": 92,
+        "downloads": 1014,
+        "unique_downloads": 390,
+        "data_volume": 8067683379649.0
       },
       "all_versions": {
-        "views": 101,
-        "unique_views": 87,
-        "downloads": 942,
-        "unique_downloads": 378,
-        "data_volume": 7946178638805.0
+        "views": 108,
+        "unique_views": 92,
+        "downloads": 1014,
+        "unique_downloads": 390,
+        "data_volume": 8067683379649.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -7954,16 +7954,16 @@
       "this_version": {
         "views": 9,
         "unique_views": 8,
-        "downloads": 49,
-        "unique_downloads": 48,
-        "data_volume": 1467514373180.0
+        "downloads": 51,
+        "unique_downloads": 50,
+        "data_volume": 1524924301490.0
       },
       "all_versions": {
         "views": 9,
         "unique_views": 8,
-        "downloads": 49,
-        "unique_downloads": 48,
-        "data_volume": 1467514373180.0
+        "downloads": 51,
+        "unique_downloads": 50,
+        "data_volume": 1524924301490.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -10096,27 +10096,9 @@
     "files": {
       "enabled": true,
       "order": [],
-      "count": 1,
-      "total_bytes": 294017205753,
-      "entries": {
-        "esm-3dzd-embedding.tar.gz": {
-          "id": "d597c0ed-77a8-451a-bac9-25574df77a6c",
-          "checksum": "md5:b3ac26252faa6ccf8a96dcdcaf5b7662",
-          "ext": "gz",
-          "size": 294017205753,
-          "mimetype": "application/gzip",
-          "storage_class": "L",
-          "key": "esm-3dzd-embedding.tar.gz",
-          "metadata": null,
-          "access": {
-            "hidden": false
-          },
-          "links": {
-            "self": "https://datarepo.eosc.cz/api/records/datst.cd6zk-k0v44/files/esm-3dzd-embedding.tar.gz",
-            "content": "https://datarepo.eosc.cz/api/records/datst.cd6zk-k0v44/files/esm-3dzd-embedding.tar.gz/content"
-          }
-        }
-      }
+      "count": 0,
+      "total_bytes": 0,
+      "entries": {}
     },
     "media_files": {
       "enabled": false,
@@ -10693,15 +10675,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 49,
-        "unique_views": 45,
+        "views": 50,
+        "unique_views": 46,
         "downloads": 109,
         "unique_downloads": 108,
         "data_volume": 3801329742057.0
       },
       "all_versions": {
-        "views": 78,
-        "unique_views": 73,
+        "views": 79,
+        "unique_views": 74,
         "downloads": 147,
         "unique_downloads": 146,
         "data_volume": 5870458673952.0
