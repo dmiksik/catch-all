@@ -820,16 +820,16 @@
       "this_version": {
         "views": 6,
         "unique_views": 6,
-        "downloads": 133,
-        "unique_downloads": 104,
-        "data_volume": 15806752998707.0
+        "downloads": 135,
+        "unique_downloads": 106,
+        "data_volume": 17351367945192.0
       },
       "all_versions": {
         "views": 6,
         "unique_views": 6,
-        "downloads": 133,
-        "unique_downloads": 104,
-        "data_volume": 15806752998707.0
+        "downloads": 135,
+        "unique_downloads": 106,
+        "data_volume": 17351367945192.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -2368,15 +2368,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 14,
-        "unique_views": 9,
+        "views": 16,
+        "unique_views": 11,
         "downloads": 1,
         "unique_downloads": 1,
         "data_volume": 8963670246.0
       },
       "all_versions": {
-        "views": 14,
-        "unique_views": 9,
+        "views": 16,
+        "unique_views": 11,
         "downloads": 1,
         "unique_downloads": 1,
         "data_volume": 8963670246.0
@@ -6697,18 +6697,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 108,
-        "unique_views": 92,
-        "downloads": 1014,
-        "unique_downloads": 390,
-        "data_volume": 8067683379649.0
+        "views": 118,
+        "unique_views": 102,
+        "downloads": 1058,
+        "unique_downloads": 434,
+        "data_volume": 8513127514907.0
       },
       "all_versions": {
-        "views": 108,
-        "unique_views": 92,
-        "downloads": 1014,
-        "unique_downloads": 390,
-        "data_volume": 8067683379649.0
+        "views": 118,
+        "unique_views": 102,
+        "downloads": 1058,
+        "unique_downloads": 434,
+        "data_volume": 8513127514907.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -9525,15 +9525,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 21,
-        "unique_views": 21,
+        "views": 22,
+        "unique_views": 22,
         "downloads": 732,
         "unique_downloads": 732,
         "data_volume": 4117926810795.0
       },
       "all_versions": {
-        "views": 21,
-        "unique_views": 21,
+        "views": 22,
+        "unique_views": 22,
         "downloads": 732,
         "unique_downloads": 732,
         "data_volume": 4117926810795.0
@@ -10096,9 +10096,27 @@
     "files": {
       "enabled": true,
       "order": [],
-      "count": 0,
-      "total_bytes": 0,
-      "entries": {}
+      "count": 1,
+      "total_bytes": 294017205753,
+      "entries": {
+        "esm-3dzd-embedding.tar.gz": {
+          "id": "d597c0ed-77a8-451a-bac9-25574df77a6c",
+          "checksum": "md5:b3ac26252faa6ccf8a96dcdcaf5b7662",
+          "ext": "gz",
+          "size": 294017205753,
+          "mimetype": "application/gzip",
+          "storage_class": "L",
+          "key": "esm-3dzd-embedding.tar.gz",
+          "metadata": null,
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.cd6zk-k0v44/files/esm-3dzd-embedding.tar.gz",
+            "content": "https://datarepo.eosc.cz/api/records/datst.cd6zk-k0v44/files/esm-3dzd-embedding.tar.gz/content"
+          }
+        }
+      }
     },
     "media_files": {
       "enabled": false,
@@ -10675,18 +10693,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 50,
-        "unique_views": 46,
-        "downloads": 109,
-        "unique_downloads": 108,
-        "data_volume": 3801329742057.0
+        "views": 51,
+        "unique_views": 47,
+        "downloads": 119,
+        "unique_downloads": 110,
+        "data_volume": 3832135098888.0
       },
       "all_versions": {
-        "views": 79,
-        "unique_views": 74,
-        "downloads": 147,
-        "unique_downloads": 146,
-        "data_volume": 5870458673952.0
+        "views": 80,
+        "unique_views": 75,
+        "downloads": 157,
+        "unique_downloads": 148,
+        "data_volume": 5901264030783.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
