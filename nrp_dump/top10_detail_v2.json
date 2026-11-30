@@ -302,9 +302,507 @@
     "files": {
       "enabled": true,
       "order": [],
-      "count": 0,
-      "total_bytes": 0,
-      "entries": {}
+      "count": 29,
+      "total_bytes": 3178258393653,
+      "entries": {
+        "AvSP_TT_NarrowTTSet.zip": {
+          "id": "d9d8b4c2-59f5-4f11-830d-af452c13a0bd",
+          "checksum": "md5:46588ba5a99b0d603e242035c02686e9",
+          "ext": "zip",
+          "size": 1544534460731,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "AvSP_TT_NarrowTTSet.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_TT_NarrowTTSet.zip",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_TT_NarrowTTSet.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_TT_NarrowTTSet.zip/container"
+          }
+        },
+        "AvSP_Bp_BroadBaseSet.mkv": {
+          "id": "b559f249-8b2a-4f84-8ac9-f2b20cad12b9",
+          "checksum": "md5:e6a53e340ab0063a10439baa91e5d09c",
+          "ext": "mkv",
+          "size": 80485754,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_Bp_BroadBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bp_BroadBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bp_BroadBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Br_BroadBaseSet.mkv": {
+          "id": "1af650b4-db70-4509-b7a0-26b5612e6689",
+          "checksum": "md5:5dc8c291f4a2432572e8d6ad367c4b59",
+          "ext": "mkv",
+          "size": 39714710,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_Br_BroadBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Br_BroadBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Br_BroadBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Bp_NarrowBaseSet.mkv": {
+          "id": "4c64b722-ab6c-4244-b04f-b5523cda82d4",
+          "checksum": "md5:7a2d972b71dfd6c59b33679d5f38bfa2",
+          "ext": "mkv",
+          "size": 80173473,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_Bp_NarrowBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bp_NarrowBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bp_NarrowBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Br_NarrowBaseSet.tar": {
+          "id": "f35985b3-c758-4002-ab6a-f6280aeb440b",
+          "checksum": "md5:f5000a65d21fa0963bd1947da930fb0c",
+          "ext": "tar",
+          "size": 3891597824,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_Br_NarrowBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Br_NarrowBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Br_NarrowBaseSet.tar/content"
+          }
+        },
+        "AvSP_Bt_NarrowBaseSet.mkv": {
+          "id": "1a588ff0-f632-4412-b7d1-4ac9d55c717f",
+          "checksum": "md5:cef4db4343c939da3032d8a2cacae07b",
+          "ext": "mkv",
+          "size": 89207273,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_Bt_NarrowBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bt_NarrowBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bt_NarrowBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Bt_BroadBaseSet.tar": {
+          "id": "ebe39c23-fc81-4d0f-a010-28cd427df868",
+          "checksum": "md5:01b7f0a6b4e3b0e7384571a2af3a7172",
+          "ext": "tar",
+          "size": 4047524864,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_Bt_BroadBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bt_BroadBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bt_BroadBaseSet.tar/content"
+          }
+        },
+        "AvSP_Br_NarrowBaseSet.mkv": {
+          "id": "c39daaca-870c-48eb-a177-7a774e64d9d2",
+          "checksum": "md5:eb205111f417a6ff6843c072ef68cf7e",
+          "ext": "mkv",
+          "size": 39750453,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_Br_NarrowBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Br_NarrowBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Br_NarrowBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Bt_NarrowBaseSet.tar": {
+          "id": "d1f9585c-33d6-47f9-9085-f16024bbeed2",
+          "checksum": "md5:b0166b58c17589370fbbd8a06426198b",
+          "ext": "tar",
+          "size": 3891597824,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_Bt_NarrowBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bt_NarrowBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bt_NarrowBaseSet.tar/content"
+          }
+        },
+        "AvSP_M_BroadBaseSet.mkv": {
+          "id": "42681964-fbfe-44b2-b850-705c97a90f50",
+          "checksum": "md5:5cf4290e150005601b44da3c4f37ccfc",
+          "ext": "mkv",
+          "size": 25670782,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_M_BroadBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_M_BroadBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_M_BroadBaseSet.mkv/content"
+          }
+        },
+        "Analyses_Broad.zip": {
+          "id": "5df3028c-734b-496b-b969-6d59b611d5ed",
+          "checksum": "md5:2053089f9a9dc5312ae3ed0c3c564745",
+          "ext": "zip",
+          "size": 6338357461,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "Analyses_Broad.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/Analyses_Broad.zip",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/Analyses_Broad.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/Analyses_Broad.zip/container"
+          }
+        },
+        "AvSP_TT_BroadTTSet.zip": {
+          "id": "e3bf09ca-06f3-422a-b372-85d1f5960861",
+          "checksum": "md5:950df70454e5c7d1ca14016419915881",
+          "ext": "zip",
+          "size": 1572914813787,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "AvSP_TT_BroadTTSet.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_TT_BroadTTSet.zip",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_TT_BroadTTSet.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_TT_BroadTTSet.zip/container"
+          }
+        },
+        "README.txt": {
+          "id": "14355629-74f3-4baf-b3b4-3581c12cce1b",
+          "checksum": "md5:9f3934b30764e05e0fe68fa36b960d8a",
+          "ext": "txt",
+          "size": 2333,
+          "mimetype": "text/plain",
+          "storage_class": "L",
+          "key": "README.txt",
+          "metadata": null,
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/README.txt",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/README.txt/content"
+          }
+        },
+        "AvSP_V_NarrowBaseSet.tar": {
+          "id": "19f8804a-c71c-40e7-b416-cb9766ec9254",
+          "checksum": "md5:89f3fbeaeac65abbae20e4407c937d2f",
+          "ext": "tar",
+          "size": 3888569344,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_V_NarrowBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_V_NarrowBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_V_NarrowBaseSet.tar/content"
+          }
+        },
+        "AvSP_Br_BroadBaseSet.tar": {
+          "id": "f882e68e-bed9-42eb-8a28-9c656b016465",
+          "checksum": "md5:82280efbc1d09eb70c12a7fba696556f",
+          "ext": "tar",
+          "size": 4047524864,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_Br_BroadBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Br_BroadBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Br_BroadBaseSet.tar/content"
+          }
+        },
+        "AvSP_Bt_BroadBaseSet.mkv": {
+          "id": "11786b0a-929e-4590-b8fb-2162a4ee3ebe",
+          "checksum": "md5:8bc696484fcc9acd6a94809dc889a4d9",
+          "ext": "mkv",
+          "size": 88463909,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_Bt_BroadBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bt_BroadBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bt_BroadBaseSet.mkv/content"
+          }
+        },
+        "Analyses_Narrow.zip": {
+          "id": "60ee0360-ee8d-4d01-ac04-db9899696451",
+          "checksum": "md5:dec52fb2caff01aade6120bb5c050cff",
+          "ext": "zip",
+          "size": 6273638042,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "Analyses_Narrow.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/Analyses_Narrow.zip",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/Analyses_Narrow.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/Analyses_Narrow.zip/container"
+          }
+        },
+        "AvSP_Bp_BroadBaseSet.tar": {
+          "id": "a8b51ecf-636c-4890-9ed4-9460b775bcc5",
+          "checksum": "md5:4aa17bf997256da060b4ae49ea000742",
+          "ext": "tar",
+          "size": 4047524864,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_Bp_BroadBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bp_BroadBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bp_BroadBaseSet.tar/content"
+          }
+        },
+        "AvSP_V_BroadBaseSet.mkv": {
+          "id": "7397ac69-dc45-4af6-aa24-aac4b6bb58be",
+          "checksum": "md5:7cd2f7946bd21f998e4deb06598605b4",
+          "ext": "mkv",
+          "size": 37969319,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_V_BroadBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_V_BroadBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_V_BroadBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Bp_NarrowBaseSet.tar": {
+          "id": "4277dbe6-7745-437e-87de-23e688f952b4",
+          "checksum": "md5:04be2738f09054fb6852469483f351a8",
+          "ext": "tar",
+          "size": 3891597824,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_Bp_NarrowBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bp_NarrowBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Bp_NarrowBaseSet.tar/content"
+          }
+        },
+        "AvSP_M_NarrowBaseSet.tar": {
+          "id": "77f7952c-d40f-4183-92b6-298e8363d6ee",
+          "checksum": "md5:51dfa90a7d6da77de529df0d0a2c79fa",
+          "ext": "tar",
+          "size": 3888569344,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_M_NarrowBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_M_NarrowBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_M_NarrowBaseSet.tar/content"
+          }
+        },
+        "AvSP_M_NarrowBaseSet.mkv": {
+          "id": "871c9026-06d4-4823-b5c0-804e9e5c489f",
+          "checksum": "md5:9bdac68b6171e443cb0f9bb8d53b1a5b",
+          "ext": "mkv",
+          "size": 25779558,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_M_NarrowBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_M_NarrowBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_M_NarrowBaseSet.mkv/content"
+          }
+        },
+        "AvSP_V_BroadBaseSet.tar": {
+          "id": "417d1817-6dec-4518-b497-466ab93b9ce8",
+          "checksum": "md5:7b33dd20e9d42c1eb6f88d5d5b592216",
+          "ext": "tar",
+          "size": 4044375040,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_V_BroadBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_V_BroadBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_V_BroadBaseSet.tar/content"
+          }
+        },
+        "AvSP_V_NarrowBaseSet.mkv": {
+          "id": "56d7e8b1-8d76-443e-9b86-382dc98aa3b1",
+          "checksum": "md5:789a19ceb7e2757cfec42f12c7d6b9e9",
+          "ext": "mkv",
+          "size": 38032648,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_V_NarrowBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_V_NarrowBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_V_NarrowBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Ic_BroadBaseSet.tar": {
+          "id": "2bf6b6fe-6441-4832-a27d-5141fe468a77",
+          "checksum": "md5:ce96acbf2a7d72cc74873c8258183a0c",
+          "ext": "tar",
+          "size": 4044375040,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_Ic_BroadBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Ic_BroadBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Ic_BroadBaseSet.tar/content"
+          }
+        },
+        "AvSP_Ic_BroadBaseSet.mkv": {
+          "id": "a8a5ec51-6ef4-466c-8f87-d8a3640ca663",
+          "checksum": "md5:4e5b7470a1421096d818640041d3d0b8",
+          "ext": "mkv",
+          "size": 18133136,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_Ic_BroadBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Ic_BroadBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Ic_BroadBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Ic_NarrowBaseSet.mkv": {
+          "id": "88e9e99f-fa5e-4db9-8aad-07eb6dc75fe0",
+          "checksum": "md5:db63ee5f772118f8a9429a47110df62b",
+          "ext": "mkv",
+          "size": 17539068,
+          "mimetype": "video/matroska",
+          "storage_class": "L",
+          "key": "AvSP_Ic_NarrowBaseSet.mkv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Ic_NarrowBaseSet.mkv",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Ic_NarrowBaseSet.mkv/content"
+          }
+        },
+        "AvSP_Ic_NarrowBaseSet.tar": {
+          "id": "d22e1fac-f39c-4551-ac17-b5712c78ca76",
+          "checksum": "md5:3a501980a3508b3a6b5edb44c0747436",
+          "ext": "tar",
+          "size": 3888569344,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_Ic_NarrowBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Ic_NarrowBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_Ic_NarrowBaseSet.tar/content"
+          }
+        },
+        "AvSP_M_BroadBaseSet.tar": {
+          "id": "5ca5d1df-16d5-4e39-9c26-03452b890107",
+          "checksum": "md5:86368c18712fd8d524ff754920d02e48",
+          "ext": "tar",
+          "size": 4044375040,
+          "mimetype": "application/x-tar",
+          "storage_class": "L",
+          "key": "AvSP_M_BroadBaseSet.tar",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_M_BroadBaseSet.tar",
+            "content": "https://datarepo.eosc.cz/api/records/datst.3nga8-wsr91/files/AvSP_M_BroadBaseSet.tar/content"
+          }
+        }
+      }
     },
     "media_files": {
       "enabled": false,
@@ -320,18 +818,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 13,
-        "unique_views": 12,
-        "downloads": 474,
-        "unique_downloads": 372,
-        "data_volume": 78561781430092.0
+        "views": 14,
+        "unique_views": 13,
+        "downloads": 478,
+        "unique_downloads": 374,
+        "data_volume": 81658633547202.0
       },
       "all_versions": {
-        "views": 13,
-        "unique_views": 12,
-        "downloads": 474,
-        "unique_downloads": 372,
-        "data_volume": 78561781430092.0
+        "views": 14,
+        "unique_views": 13,
+        "downloads": 478,
+        "unique_downloads": 374,
+        "data_volume": 81658633547202.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -1870,15 +2368,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 25,
-        "unique_views": 20,
+        "views": 27,
+        "unique_views": 22,
         "downloads": 283,
         "unique_downloads": 243,
         "data_volume": 17970556608078.0
       },
       "all_versions": {
-        "views": 25,
-        "unique_views": 20,
+        "views": 27,
+        "unique_views": 22,
         "downloads": 283,
         "unique_downloads": 243,
         "data_volume": 17970556608078.0
@@ -3092,15 +3590,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 15,
-        "unique_views": 15,
+        "views": 16,
+        "unique_views": 16,
         "downloads": 124,
         "unique_downloads": 123,
         "data_volume": 4429891631871.0
       },
       "all_versions": {
-        "views": 15,
-        "unique_views": 15,
+        "views": 16,
+        "unique_views": 16,
         "downloads": 124,
         "unique_downloads": 123,
         "data_volume": 4429891631871.0
@@ -4690,561 +5188,6 @@
     "state_timestamp": "2026-06-19T19:57:47.973765+00:00"
   },
   {
-    "id": "hjbxn-0yc34",
-    "created": "2026-10-04T07:32:34.054039+00:00",
-    "updated": "2026-10-05T08:35:56.436830+00:00",
-    "links": {
-      "self": "https://datarepo.eosc.cz/api/datasets/hjbxn-0yc34",
-      "self_html": "https://datarepo.eosc.cz/datasets/records/hjbxn-0yc34",
-      "preview_html": "https://datarepo.eosc.cz/datasets/records/hjbxn-0yc34?preview=1",
-      "doi": "https://doi.org/10.48700/hjbxn-0yc34",
-      "self_doi": "https://doi.org/10.48700/hjbxn-0yc34",
-      "self_doi_html": "https://datarepo.eosc.cz/doi/10.48700/hjbxn-0yc34",
-      "reserve_doi": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/draft/pids/doi",
-      "parent": "https://datarepo.eosc.cz/api/datasets/m1qyd-htm14",
-      "parent_html": "https://datarepo.eosc.cz/records/m1qyd-htm14",
-      "parent_doi": "https://doi.org/10.48700/m1qyd-htm14",
-      "parent_doi_html": "https://datarepo.eosc.cz/doi/10.48700/m1qyd-htm14",
-      "self_iiif_manifest": "https://datarepo.eosc.cz/api/iiif/record:hjbxn-0yc34/manifest",
-      "self_iiif_sequence": "https://datarepo.eosc.cz/api/iiif/record:hjbxn-0yc34/sequence/default",
-      "files": "https://datarepo.eosc.cz/api/datasets/hjbxn-0yc34/files",
-      "media_files": "https://datarepo.eosc.cz/api/datasets/hjbxn-0yc34/media-files",
-      "archive": "https://datarepo.eosc.cz/api/datasets/hjbxn-0yc34/files-archive",
-      "archive_media": "https://datarepo.eosc.cz/api/datasets/hjbxn-0yc34/media-files-archive",
-      "latest": "https://datarepo.eosc.cz/api/datasets/hjbxn-0yc34/versions/latest",
-      "latest_html": "https://datarepo.eosc.cz/datasets/records/hjbxn-0yc34/latest",
-      "versions": "https://datarepo.eosc.cz/api/datasets/hjbxn-0yc34/versions",
-      "record": "https://datarepo.eosc.cz/api/datasets/hjbxn-0yc34",
-      "access_links": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/access/links",
-      "access_grants": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/access/grants",
-      "access_users": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/access/users",
-      "access_groups": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/access/groups",
-      "access_request": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/access/request",
-      "access": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/access",
-      "communities": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/communities",
-      "communities-suggestions": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/communities-suggestions",
-      "request_deletion": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/request-deletion",
-      "file_modification": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/file-modification",
-      "quota_increase": "https://datarepo.eosc.cz/api/records/hjbxn-0yc34/quota-increase",
-      "requests": "https://datarepo.eosc.cz/api/requests/?topic=record:hjbxn-0yc34",
-      "applicable-requests": "https://datarepo.eosc.cz/api/requests/applicable?topic=record:hjbxn-0yc34"
-    },
-    "revision_id": 14,
-    "parent": {
-      "id": "m1qyd-htm14",
-      "access": {
-        "owned_by": {
-          "user": "509"
-        },
-        "settings": {
-          "allow_user_requests": false,
-          "allow_guest_requests": false,
-          "accept_conditions_text": null,
-          "secret_link_expiration": 0
-        }
-      },
-      "communities": {},
-      "pids": {
-        "doi": {
-          "identifier": "10.48700/m1qyd-htm14",
-          "provider": "datacite",
-          "client": "datacite"
-        }
-      },
-      "workflow": null
-    },
-    "versions": {
-      "is_latest": true,
-      "index": 2
-    },
-    "is_published": true,
-    "is_draft": false,
-    "pids": {
-      "doi": {
-        "identifier": "10.48700/hjbxn-0yc34",
-        "provider": "datacite",
-        "client": "datacite"
-      },
-      "oai": {
-        "identifier": "oai:datarepo.eosc.cz:hjbxn-0yc34",
-        "provider": "oai"
-      }
-    },
-    "metadata": {
-      "publication_date": "2026-10-04",
-      "version": "1.1.0",
-      "title": "Open multimodal dataset for rolling bearing degradation",
-      "description": "<div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item\">\n<p>This dataset contains multimodal measurements acquired from an electromechanical drivetrain bearing test bench under stable operating and loading conditions. The dataset includes raw vibration acceleration signals, acoustic emission signal parameters, temperature measurements, applied load, motor torque, and rotational speed records collected simultaneously from multiple sensors installed on the test setup. The measurements were obtained during long-term experiments. The combination of high-frequency sensing data and operational parameters enables research in condition monitoring, fault diagnosis, predictive maintenance, anomaly detection, and machine learning for industrial systems. By providing synchronized measurements from multiple sensing modalities, the dataset supports the development and validation of advanced signal processing techniques, feature extraction methods, data fusion approaches, and artificial intelligence algorithms for machinery health assessment. The dataset can also serve as a benchmark resource for comparative studies and the evaluation of novel diagnostic and prognostic methodologies for rotating machinery and electromechanical systems.</p>\n</div>",
-      "publisher": "Data Catch-all Repository",
-      "creators": [
-        {
-          "person_or_org": {
-            "type": "personal",
-            "name": "Doseděl, Martin",
-            "given_name": "Martin",
-            "family_name": "Doseděl",
-            "identifiers": [
-              {
-                "identifier": "0000-0002-3170-6423",
-                "scheme": "orcid"
-              }
-            ]
-          },
-          "affiliations": [
-            {
-              "id": "orjk:90041",
-              "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
-              "identifiers": [
-                {
-                  "identifier": "90041",
-                  "scheme": "orjk"
-                },
-                {
-                  "identifier": "03613d656",
-                  "scheme": "parent-id"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "person_or_org": {
-            "type": "personal",
-            "name": "Hnidka, Jakub",
-            "given_name": "Jakub",
-            "family_name": "Hnidka",
-            "identifiers": [
-              {
-                "identifier": "0000-0003-1712-079X",
-                "scheme": "orcid"
-              }
-            ]
-          },
-          "affiliations": [
-            {
-              "id": "orjk:90041",
-              "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
-              "identifiers": [
-                {
-                  "identifier": "90041",
-                  "scheme": "orjk"
-                },
-                {
-                  "identifier": "03613d656",
-                  "scheme": "parent-id"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "person_or_org": {
-            "type": "personal",
-            "name": "Havránek, Zdeněk",
-            "given_name": "Zdeněk",
-            "family_name": "Havránek",
-            "identifiers": [
-              {
-                "identifier": "0000-0002-8761-6590",
-                "scheme": "orcid"
-              }
-            ]
-          },
-          "affiliations": [
-            {
-              "id": "orjk:90041",
-              "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
-              "identifiers": [
-                {
-                  "identifier": "90041",
-                  "scheme": "orjk"
-                },
-                {
-                  "identifier": "03613d656",
-                  "scheme": "parent-id"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "contributors": [
-        {
-          "person_or_org": {
-            "type": "personal",
-            "name": "Doseděl, Martin",
-            "given_name": "Martin",
-            "family_name": "Doseděl",
-            "identifiers": [
-              {
-                "identifier": "0000-0002-3170-6423",
-                "scheme": "orcid"
-              }
-            ]
-          },
-          "role": {
-            "id": "contactperson",
-            "title": {
-              "cs": "Kontaktní osoba",
-              "en": "Contact Person"
-            }
-          },
-          "affiliations": [
-            {
-              "id": "orjk:90041",
-              "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
-              "identifiers": [
-                {
-                  "identifier": "90041",
-                  "scheme": "orjk"
-                },
-                {
-                  "identifier": "03613d656",
-                  "scheme": "parent-id"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "dates": [
-        {
-          "date": "2026-10-04",
-          "type": {
-            "id": "submitted",
-            "title": {
-              "cs": "Datum podání",
-              "en": "Date Submitted"
-            }
-          },
-          "description": "C|orrected version of dataset, mainly torque calculation"
-        }
-      ],
-      "subjects": [
-        {
-          "subject": "bearing"
-        },
-        {
-          "subject": "vibrodiagnostics"
-        },
-        {
-          "subject": "RUL"
-        },
-        {
-          "subject": "run-to-failure test"
-        }
-      ],
-      "funding": [
-        {
-          "funder": {
-            "id": "04v0fk911",
-            "name": "Technologická agentura České republiky"
-          },
-          "award": {
-            "number": "TN02000028"
-          }
-        },
-        {
-          "funder": {
-            "id": "00k4n6c32",
-            "name": "Evropská komise"
-          },
-          "award": {
-            "number": "857306"
-          }
-        },
-        {
-          "funder": {
-            "id": "037n8p820",
-            "name": "Ministerstvo školství, mládeže a tělovýchovy"
-          },
-          "award": {
-            "number": "CZ.02.1.01/0.0/0.0/17_043/0010085"
-          }
-        },
-        {
-          "funder": {
-            "id": "00k4n6c32",
-            "name": "Evropská komise"
-          },
-          "award": {
-            "number": "101112338",
-            "title": {
-              "cs": "Reliable Powerdown for Industrial Drives"
-            },
-            "identifiers": [
-              {
-                "identifier": "https://www.r-podid.eu/",
-                "scheme": "url"
-              }
-            ]
-          }
-        }
-      ],
-      "resource_type": {
-        "id": "dataset",
-        "title": {
-          "cs": "Datová sada",
-          "en": "Dataset"
-        }
-      },
-      "languages": [
-        {
-          "id": "eng",
-          "title": {
-            "cs": "angličtina",
-            "en": "English"
-          }
-        }
-      ],
-      "related_resources": [
-        {
-          "publication_date": "2026-09-29",
-          "title": "Condition Indicators For Rolling Bearing Degradation Based On Vibration Measurements: Experimental Results From A Controlled Run",
-          "publisher": "The International Institute of Acoustics and Vibration",
-          "identifiers": [
-            {
-              "identifier": "11012/527855",
-              "scheme": "handle"
-            }
-          ],
-          "creators": [
-            {
-              "person_or_org": {
-                "type": "personal",
-                "name": "Doseděl, Martin",
-                "given_name": "Martin",
-                "family_name": "Doseděl",
-                "identifiers": [
-                  {
-                    "identifier": "0000-0002-3170-6423",
-                    "scheme": "orcid"
-                  }
-                ]
-              },
-              "affiliations": [
-                {
-                  "id": "orjk:90041",
-                  "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
-                  "identifiers": [
-                    {
-                      "identifier": "90041",
-                      "scheme": "orjk"
-                    },
-                    {
-                      "identifier": "03613d656",
-                      "scheme": "parent-id"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "person_or_org": {
-                "type": "personal",
-                "name": "Hnidka, Jakub",
-                "given_name": "Jakub",
-                "family_name": "Hnidka",
-                "identifiers": [
-                  {
-                    "identifier": "0000-0003-1712-079X",
-                    "scheme": "orcid"
-                  }
-                ]
-              },
-              "affiliations": [
-                {
-                  "id": "orjk:90041",
-                  "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
-                  "identifiers": [
-                    {
-                      "identifier": "90041",
-                      "scheme": "orjk"
-                    },
-                    {
-                      "identifier": "03613d656",
-                      "scheme": "parent-id"
-                    }
-                  ]
-                }
-              ]
-            },
-            {
-              "person_or_org": {
-                "type": "personal",
-                "name": "Havránek, Zdeněk",
-                "given_name": "Zdeněk",
-                "family_name": "Havránek",
-                "identifiers": [
-                  {
-                    "identifier": "0000-0002-8761-6590",
-                    "scheme": "orcid"
-                  }
-                ]
-              },
-              "affiliations": [
-                {
-                  "id": "orjk:90041",
-                  "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
-                  "identifiers": [
-                    {
-                      "identifier": "90041",
-                      "scheme": "orjk"
-                    },
-                    {
-                      "identifier": "03613d656",
-                      "scheme": "parent-id"
-                    }
-                  ]
-                }
-              ]
-            }
-          ],
-          "dates": [
-            {
-              "date": "2026-09-29",
-              "type": {
-                "id": "other",
-                "title": {
-                  "cs": "Jiné datum",
-                  "en": "Other date"
-                }
-              }
-            }
-          ],
-          "subjects": [
-            {
-              "subject": "bearing lifecycle testing"
-            },
-            {
-              "subject": "vibration-based health monitoring"
-            },
-            {
-              "subject": "condition indicators"
-            }
-          ],
-          "funding": [
-            {
-              "funder": {
-                "id": "04v0fk911",
-                "name": "Technologická agentura České republiky"
-              },
-              "award": {
-                "number": "TN02000028"
-              }
-            },
-            {
-              "funder": {
-                "id": "00k4n6c32",
-                "name": "Evropská komise"
-              },
-              "award": {
-                "number": "857306"
-              }
-            },
-            {
-              "funder": {
-                "id": "037n8p820",
-                "name": "Ministerstvo školství, mládeže a tělovýchovy"
-              },
-              "award": {
-                "number": "CZ.02.1.01/0.0/0.0/17_043/0010085"
-              }
-            }
-          ],
-          "resource_type": {
-            "id": "publication-conferencepaper",
-            "title": {
-              "cs": "Konferenční příspěvek",
-              "en": "Conference paper"
-            }
-          },
-          "languages": [
-            {
-              "id": "eng",
-              "title": {
-                "cs": "angličtina",
-                "en": "English"
-              }
-            }
-          ],
-          "relation_type": {
-            "id": "iscontinuedby",
-            "title": {
-              "cs": "je pokračováním (čeho)",
-              "en": "is continued by"
-            }
-          }
-        }
-      ],
-      "rights": [
-        {
-          "id": "cc-by-4.0",
-          "title": {
-            "cs": "Creative Commons Uveďte původ 4.0 Mezinárodní licence",
-            "en": "Creative Commons Attribution 4.0 International"
-          },
-          "description": {
-            "cs": "Umožňuje ostatním rozmnožovat, rozšiřovat, vystavovat a sdělovat dílo a z něj odvozená díla pouze při uvedení autora. V češtině: Uveďte původ (v češtině dříve označováno jako Uveďte autora); v angličtině: Attribution; zkratka CC BY.",
-            "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
-          },
-          "props": {
-            "url": "https://creativecommons.org/licenses/by/4.0/",
-            "scheme": "spdx"
-          }
-        }
-      ]
-    },
-    "custom_fields": {},
-    "access": {
-      "record": "public",
-      "files": "public",
-      "embargo": {
-        "active": false,
-        "reason": null
-      },
-      "status": "open"
-    },
-    "files": {
-      "enabled": true,
-      "order": [],
-      "count": 0,
-      "total_bytes": 0,
-      "entries": {}
-    },
-    "media_files": {
-      "enabled": false,
-      "order": [],
-      "count": 0,
-      "total_bytes": 0,
-      "entries": {}
-    },
-    "status": "published",
-    "deletion_status": {
-      "is_deleted": false,
-      "status": "P"
-    },
-    "stats": {
-      "this_version": {
-        "views": 153,
-        "unique_views": 130,
-        "downloads": 4147,
-        "unique_downloads": 1248,
-        "data_volume": 37757145529435.0
-      },
-      "all_versions": {
-        "views": 153,
-        "unique_views": 130,
-        "downloads": 4147,
-        "unique_downloads": 1248,
-        "data_volume": 37757145529435.0
-      }
-    },
-    "$schema": "local://datasets-v1.1.0.json",
-    "state": "published",
-    "state_timestamp": "2026-10-04T07:32:34.058452+00:00"
-  },
-  {
     "id": "datst.3q9we-bks74",
     "created": "2022-01-28T09:47:38.309898+00:00",
     "updated": "2026-06-23T11:04:19.121205+00:00",
@@ -5850,15 +5793,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 8,
-        "unique_views": 8,
+        "views": 9,
+        "unique_views": 9,
         "downloads": 63,
         "unique_downloads": 31,
         "data_volume": 1416312552123.0
       },
       "all_versions": {
-        "views": 8,
-        "unique_views": 8,
+        "views": 9,
+        "unique_views": 9,
         "downloads": 63,
         "unique_downloads": 31,
         "data_volume": 1416312552123.0
@@ -6483,16 +6426,16 @@
       "this_version": {
         "views": 12,
         "unique_views": 10,
-        "downloads": 114,
-        "unique_downloads": 112,
-        "data_volume": 3419006331117.0
+        "downloads": 117,
+        "unique_downloads": 114,
+        "data_volume": 3557476146044.0
       },
       "all_versions": {
         "views": 12,
         "unique_views": 10,
-        "downloads": 114,
-        "unique_downloads": 112,
-        "data_volume": 3419006331117.0
+        "downloads": 117,
+        "unique_downloads": 114,
+        "data_volume": 3557476146044.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -8054,23 +7997,1475 @@
     },
     "stats": {
       "this_version": {
-        "views": 30,
-        "unique_views": 29,
-        "downloads": 915,
-        "unique_downloads": 915,
-        "data_volume": 5147525784714.0
+        "views": 31,
+        "unique_views": 30,
+        "downloads": 917,
+        "unique_downloads": 917,
+        "data_volume": 5147823697644.0
       },
       "all_versions": {
-        "views": 30,
-        "unique_views": 29,
-        "downloads": 915,
-        "unique_downloads": 915,
-        "data_volume": 5147525784714.0
+        "views": 31,
+        "unique_views": 30,
+        "downloads": 917,
+        "unique_downloads": 917,
+        "data_volume": 5147823697644.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
     "state": "published",
     "state_timestamp": "2026-06-19T16:19:34.101158+00:00"
+  },
+  {
+    "id": "r9msd-3cg43",
+    "created": "2026-11-30T07:15:13.690882+00:00",
+    "updated": "2026-11-30T08:37:40.803432+00:00",
+    "links": {
+      "self": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43",
+      "self_html": "https://datarepo.eosc.cz/datasets/records/r9msd-3cg43",
+      "doi": "https://doi.org/10.48700/r9msd-3cg43",
+      "self_doi": "https://doi.org/10.48700/r9msd-3cg43",
+      "self_doi_html": "https://datarepo.eosc.cz/doi/10.48700/r9msd-3cg43",
+      "reserve_doi": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/draft/pids/doi",
+      "parent": "https://datarepo.eosc.cz/api/datasets/m1qyd-htm14",
+      "parent_html": "https://datarepo.eosc.cz/records/m1qyd-htm14",
+      "parent_doi": "https://doi.org/10.48700/m1qyd-htm14",
+      "parent_doi_html": "https://datarepo.eosc.cz/doi/10.48700/m1qyd-htm14",
+      "self_iiif_manifest": "https://datarepo.eosc.cz/api/iiif/record:r9msd-3cg43/manifest",
+      "self_iiif_sequence": "https://datarepo.eosc.cz/api/iiif/record:r9msd-3cg43/sequence/default",
+      "files": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43/files",
+      "media_files": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43/media-files",
+      "archive": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43/files-archive",
+      "archive_media": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43/media-files-archive",
+      "latest": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43/versions/latest",
+      "latest_html": "https://datarepo.eosc.cz/datasets/records/r9msd-3cg43/latest",
+      "versions": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43/versions",
+      "record": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43",
+      "access_links": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/access/links",
+      "access_grants": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/access/grants",
+      "access_users": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/access/users",
+      "access_groups": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/access/groups",
+      "access_request": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/access/request",
+      "access": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/access",
+      "communities": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/communities",
+      "communities-suggestions": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/communities-suggestions",
+      "request_deletion": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/request-deletion",
+      "file_modification": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/file-modification",
+      "quota_increase": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/quota-increase",
+      "requests": "https://datarepo.eosc.cz/api/requests/?topic=record:r9msd-3cg43",
+      "applicable-requests": "https://datarepo.eosc.cz/api/requests/applicable?topic=record:r9msd-3cg43"
+    },
+    "revision_id": 11,
+    "parent": {
+      "id": "m1qyd-htm14",
+      "access": {
+        "owned_by": {
+          "user": "509"
+        },
+        "settings": {
+          "allow_user_requests": false,
+          "allow_guest_requests": false,
+          "accept_conditions_text": null,
+          "secret_link_expiration": 0
+        }
+      },
+      "communities": {},
+      "pids": {
+        "doi": {
+          "identifier": "10.48700/m1qyd-htm14",
+          "provider": "datacite",
+          "client": "datacite"
+        }
+      },
+      "workflow": null
+    },
+    "versions": {
+      "is_latest": true,
+      "index": 3
+    },
+    "is_published": true,
+    "is_draft": false,
+    "pids": {
+      "doi": {
+        "identifier": "10.48700/r9msd-3cg43",
+        "provider": "datacite",
+        "client": "datacite"
+      },
+      "oai": {
+        "identifier": "oai:datarepo.eosc.cz:r9msd-3cg43",
+        "provider": "oai"
+      }
+    },
+    "metadata": {
+      "publication_date": "2026-11-30",
+      "version": "1.2.0",
+      "title": "Open multimodal dataset for rolling bearing degradation",
+      "description": "<div class=\"clearfix text-formatted field field--name-body field--type-text-with-summary field--label-hidden field__item\">\n<p>This dataset contains multimodal measurements acquired from an electromechanical drivetrain bearing test bench under stable operating and loading conditions. The dataset includes raw vibration acceleration signals, acoustic emission signal parameters, temperature measurements, applied load, motor torque, and rotational speed records collected simultaneously from multiple sensors installed on the test setup. The measurements were obtained during long-term experiments. The combination of high-frequency sensing data and operational parameters enables research in condition monitoring, fault diagnosis, predictive maintenance, anomaly detection, and machine learning for industrial systems. By providing synchronized measurements from multiple sensing modalities, the dataset supports the development and validation of advanced signal processing techniques, feature extraction methods, data fusion approaches, and artificial intelligence algorithms for machinery health assessment. The dataset can also serve as a benchmark resource for comparative studies and the evaluation of novel diagnostic and prognostic methodologies for rotating machinery and electromechanical systems.</p>\n</div>",
+      "publisher": "Data Catch-all Repository",
+      "creators": [
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Doseděl, Martin",
+            "given_name": "Martin",
+            "family_name": "Doseděl",
+            "identifiers": [
+              {
+                "identifier": "0000-0002-3170-6423",
+                "scheme": "orcid"
+              }
+            ]
+          },
+          "affiliations": [
+            {
+              "id": "orjk:90041",
+              "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
+              "identifiers": [
+                {
+                  "identifier": "90041",
+                  "scheme": "orjk"
+                },
+                {
+                  "identifier": "03613d656",
+                  "scheme": "parent-id"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Hnidka, Jakub",
+            "given_name": "Jakub",
+            "family_name": "Hnidka",
+            "identifiers": [
+              {
+                "identifier": "0000-0003-1712-079X",
+                "scheme": "orcid"
+              }
+            ]
+          },
+          "affiliations": [
+            {
+              "id": "orjk:90041",
+              "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
+              "identifiers": [
+                {
+                  "identifier": "90041",
+                  "scheme": "orjk"
+                },
+                {
+                  "identifier": "03613d656",
+                  "scheme": "parent-id"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Havránek, Zdeněk",
+            "given_name": "Zdeněk",
+            "family_name": "Havránek",
+            "identifiers": [
+              {
+                "identifier": "0000-0002-8761-6590",
+                "scheme": "orcid"
+              }
+            ]
+          },
+          "affiliations": [
+            {
+              "id": "orjk:90041",
+              "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
+              "identifiers": [
+                {
+                  "identifier": "90041",
+                  "scheme": "orjk"
+                },
+                {
+                  "identifier": "03613d656",
+                  "scheme": "parent-id"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "contributors": [
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Doseděl, Martin",
+            "given_name": "Martin",
+            "family_name": "Doseděl",
+            "identifiers": [
+              {
+                "identifier": "0000-0002-3170-6423",
+                "scheme": "orcid"
+              }
+            ]
+          },
+          "role": {
+            "id": "contactperson",
+            "title": {
+              "cs": "Kontaktní osoba",
+              "en": "Contact Person"
+            }
+          },
+          "affiliations": [
+            {
+              "id": "orjk:90041",
+              "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
+              "identifiers": [
+                {
+                  "identifier": "90041",
+                  "scheme": "orjk"
+                },
+                {
+                  "identifier": "03613d656",
+                  "scheme": "parent-id"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-11-30",
+          "type": {
+            "id": "submitted",
+            "title": {
+              "cs": "Datum podání",
+              "en": "Date Submitted"
+            }
+          },
+          "description": "Version 1.2.0 revised during the peer review of the data article: 45 tests with uniform stop rules (9 tests removed), vibration records restricted to nominal operating conditions, AE timestamps aligned with the UTC time base of the vibration records, checksums, manifest and reading scripts added."
+        }
+      ],
+      "subjects": [
+        {
+          "subject": "bearing"
+        },
+        {
+          "subject": "vibrodiagnostics"
+        },
+        {
+          "subject": "RUL"
+        },
+        {
+          "subject": "run-to-failure test"
+        }
+      ],
+      "funding": [
+        {
+          "funder": {
+            "id": "04v0fk911",
+            "name": "Technologická agentura České republiky"
+          },
+          "award": {
+            "number": "TN02000028"
+          }
+        },
+        {
+          "funder": {
+            "id": "00k4n6c32",
+            "name": "Evropská komise"
+          },
+          "award": {
+            "number": "857306"
+          }
+        },
+        {
+          "funder": {
+            "id": "037n8p820",
+            "name": "Ministerstvo školství, mládeže a tělovýchovy"
+          },
+          "award": {
+            "number": "CZ.02.1.01/0.0/0.0/17_043/0010085"
+          }
+        },
+        {
+          "funder": {
+            "id": "00k4n6c32",
+            "name": "Evropská komise"
+          },
+          "award": {
+            "number": "101112338",
+            "title": {
+              "cs": "Reliable Powerdown for Industrial Drives"
+            },
+            "identifiers": [
+              {
+                "identifier": "https://www.r-podid.eu/",
+                "scheme": "url"
+              }
+            ]
+          }
+        }
+      ],
+      "resource_type": {
+        "id": "dataset",
+        "title": {
+          "cs": "Datová sada",
+          "en": "Dataset"
+        }
+      },
+      "languages": [
+        {
+          "id": "eng",
+          "title": {
+            "cs": "angličtina",
+            "en": "English"
+          }
+        }
+      ],
+      "related_resources": [
+        {
+          "publication_date": "2026-09-29",
+          "title": "Condition Indicators For Rolling Bearing Degradation Based On Vibration Measurements: Experimental Results From A Controlled Run",
+          "publisher": "The International Institute of Acoustics and Vibration",
+          "identifiers": [
+            {
+              "identifier": "11012/527855",
+              "scheme": "handle"
+            }
+          ],
+          "creators": [
+            {
+              "person_or_org": {
+                "type": "personal",
+                "name": "Doseděl, Martin",
+                "given_name": "Martin",
+                "family_name": "Doseděl",
+                "identifiers": [
+                  {
+                    "identifier": "0000-0002-3170-6423",
+                    "scheme": "orcid"
+                  }
+                ]
+              },
+              "affiliations": [
+                {
+                  "id": "orjk:90041",
+                  "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
+                  "identifiers": [
+                    {
+                      "identifier": "90041",
+                      "scheme": "orjk"
+                    },
+                    {
+                      "identifier": "03613d656",
+                      "scheme": "parent-id"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "person_or_org": {
+                "type": "personal",
+                "name": "Hnidka, Jakub",
+                "given_name": "Jakub",
+                "family_name": "Hnidka",
+                "identifiers": [
+                  {
+                    "identifier": "0000-0003-1712-079X",
+                    "scheme": "orcid"
+                  }
+                ]
+              },
+              "affiliations": [
+                {
+                  "id": "orjk:90041",
+                  "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
+                  "identifiers": [
+                    {
+                      "identifier": "90041",
+                      "scheme": "orjk"
+                    },
+                    {
+                      "identifier": "03613d656",
+                      "scheme": "parent-id"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "person_or_org": {
+                "type": "personal",
+                "name": "Havránek, Zdeněk",
+                "given_name": "Zdeněk",
+                "family_name": "Havránek",
+                "identifiers": [
+                  {
+                    "identifier": "0000-0002-8761-6590",
+                    "scheme": "orcid"
+                  }
+                ]
+              },
+              "affiliations": [
+                {
+                  "id": "orjk:90041",
+                  "name": "CEITEC Vysoké učení technické v Brně / Vysoké učení technické v Brně",
+                  "identifiers": [
+                    {
+                      "identifier": "90041",
+                      "scheme": "orjk"
+                    },
+                    {
+                      "identifier": "03613d656",
+                      "scheme": "parent-id"
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "date": "2026-09-29",
+              "type": {
+                "id": "other",
+                "title": {
+                  "cs": "Jiné datum",
+                  "en": "Other date"
+                }
+              }
+            }
+          ],
+          "subjects": [
+            {
+              "subject": "bearing lifecycle testing"
+            },
+            {
+              "subject": "vibration-based health monitoring"
+            },
+            {
+              "subject": "condition indicators"
+            }
+          ],
+          "funding": [
+            {
+              "funder": {
+                "id": "04v0fk911",
+                "name": "Technologická agentura České republiky"
+              },
+              "award": {
+                "number": "TN02000028"
+              }
+            },
+            {
+              "funder": {
+                "id": "00k4n6c32",
+                "name": "Evropská komise"
+              },
+              "award": {
+                "number": "857306"
+              }
+            },
+            {
+              "funder": {
+                "id": "037n8p820",
+                "name": "Ministerstvo školství, mládeže a tělovýchovy"
+              },
+              "award": {
+                "number": "CZ.02.1.01/0.0/0.0/17_043/0010085"
+              }
+            }
+          ],
+          "resource_type": {
+            "id": "publication-conferencepaper",
+            "title": {
+              "cs": "Konferenční příspěvek",
+              "en": "Conference paper"
+            }
+          },
+          "languages": [
+            {
+              "id": "eng",
+              "title": {
+                "cs": "angličtina",
+                "en": "English"
+              }
+            }
+          ],
+          "relation_type": {
+            "id": "iscontinuedby",
+            "title": {
+              "cs": "je pokračováním (čeho)",
+              "en": "is continued by"
+            }
+          }
+        }
+      ],
+      "rights": [
+        {
+          "id": "cc-by-4.0",
+          "title": {
+            "cs": "Creative Commons Uveďte původ 4.0 Mezinárodní licence",
+            "en": "Creative Commons Attribution 4.0 International"
+          },
+          "description": {
+            "cs": "Umožňuje ostatním rozmnožovat, rozšiřovat, vystavovat a sdělovat dílo a z něj odvozená díla pouze při uvedení autora. V češtině: Uveďte původ (v češtině dříve označováno jako Uveďte autora); v angličtině: Attribution; zkratka CC BY.",
+            "en": "The Creative Commons Attribution license allows re-distribution and re-use of a licensed work on the condition that the creator is appropriately credited."
+          },
+          "props": {
+            "url": "https://creativecommons.org/licenses/by/4.0/",
+            "scheme": "spdx"
+          }
+        }
+      ]
+    },
+    "custom_fields": {},
+    "access": {
+      "record": "public",
+      "files": "public",
+      "embargo": {
+        "active": false,
+        "reason": null
+      },
+      "status": "open"
+    },
+    "files": {
+      "enabled": true,
+      "order": [],
+      "count": 50,
+      "total_bytes": 315028652828,
+      "entries": {
+        "test_summary.csv": {
+          "id": "33497a15-247b-4e76-aa90-144e375f3ed9",
+          "checksum": "md5:dffe4f34698d56a0ea04c5cd61874ec2",
+          "ext": "csv",
+          "size": 12858,
+          "mimetype": "text/csv",
+          "storage_class": "L",
+          "key": "test_summary.csv",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/test_summary.csv",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/test_summary.csv/content"
+          }
+        },
+        "260313-ManA-Pos2.zip": {
+          "id": "0a6b425a-103c-4f9f-9493-d8578c49cb55",
+          "checksum": "md5:64cc5bb5740ca04342f64ae917cebc9d",
+          "ext": "zip",
+          "size": 984412865,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260313-ManA-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos2.zip/container"
+          }
+        },
+        "260313-ManA-Pos5.zip": {
+          "id": "88319f56-95ab-4e60-94c2-13a880a4433f",
+          "checksum": "md5:a69390fc15671979344a64d53d9afa2b",
+          "ext": "zip",
+          "size": 980683848,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260313-ManA-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos5.zip/container"
+          }
+        },
+        "260624-ManC-Pos4.zip": {
+          "id": "7f1c62cf-4845-4197-bdd6-0ad968d6a750",
+          "checksum": "md5:7087d3c893f8c66808ed73b3b04cec0a",
+          "ext": "zip",
+          "size": 19100065301,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260624-ManC-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos4.zip/container"
+          }
+        },
+        "260624-ManC-Pos5.zip": {
+          "id": "a74b7895-e7d7-4e37-b134-7a999931f1d2",
+          "checksum": "md5:8b4df1d9b1bb22f7969739b9744a7781",
+          "ext": "zip",
+          "size": 821858640,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260624-ManC-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos5.zip/container"
+          }
+        },
+        "260615-ManC-Pos3.zip": {
+          "id": "41e9f40a-6fb2-494e-82da-d8fb5a35da8f",
+          "checksum": "md5:dbe52fdb3891903a034a4bbd3382266b",
+          "ext": "zip",
+          "size": 1043078617,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260615-ManC-Pos3.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos3.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos3.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos3.zip/container"
+          }
+        },
+        "260702-ManC-Pos3.zip": {
+          "id": "99f927d6-4294-436b-aba9-dc75f5b86eea",
+          "checksum": "md5:16bf358c387fab0bb51b5bdbcf33889f",
+          "ext": "zip",
+          "size": 10367601839,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260702-ManC-Pos3.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260702-ManC-Pos3.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260702-ManC-Pos3.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260702-ManC-Pos3.zip/container"
+          }
+        },
+        "CHANGELOG.txt": {
+          "id": "0c8ba7fa-9561-46b1-b557-e3616c88b4de",
+          "checksum": "md5:c24fbb30f28a75b5dbf2a4a9845ff2ba",
+          "ext": "txt",
+          "size": 3571,
+          "mimetype": "text/plain",
+          "storage_class": "L",
+          "key": "CHANGELOG.txt",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/CHANGELOG.txt",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/CHANGELOG.txt/content"
+          }
+        },
+        "260401-ManB-Pos1.zip": {
+          "id": "ea72583c-62c3-482f-914d-e05dc942f211",
+          "checksum": "md5:635f517ff8bbaf58fa75f3523926f03d",
+          "ext": "zip",
+          "size": 725135503,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260401-ManB-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260401-ManB-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260401-ManB-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260401-ManB-Pos1.zip/container"
+          }
+        },
+        "260902-ManD-Pos4.zip": {
+          "id": "0e1c1056-ca81-4f59-a65f-5d7e5f3bee1a",
+          "checksum": "md5:eb3e904f23f2c1f58542845986819257",
+          "ext": "zip",
+          "size": 16776876561,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260902-ManD-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260902-ManD-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260902-ManD-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260902-ManD-Pos4.zip/container"
+          }
+        },
+        "260910-ManA-Pos1.zip": {
+          "id": "bb193983-7d73-41f2-acd4-92412beef2ab",
+          "checksum": "md5:79e926af762e6b93ababbd2752706e22",
+          "ext": "zip",
+          "size": 627773981,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260910-ManA-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos1.zip/container"
+          }
+        },
+        "260910-ManA-Pos2.zip": {
+          "id": "61414f3b-38cb-4a0b-b937-6b90526dacff",
+          "checksum": "md5:6e08eab635193291754d5e33fc6595f8",
+          "ext": "zip",
+          "size": 1865140692,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260910-ManA-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos2.zip/container"
+          }
+        },
+        "260910-ManA-Pos4.zip": {
+          "id": "428719c7-e53b-4bd2-b0ad-462b7fb69792",
+          "checksum": "md5:90b99b283194e9fa7623eebc308d6fe2",
+          "ext": "zip",
+          "size": 5336672474,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260910-ManA-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos4.zip/container"
+          }
+        },
+        "260313-ManA-Pos1.zip": {
+          "id": "55d3c016-9e4f-40bd-afed-bab5bbc7298e",
+          "checksum": "md5:ec6ca77c4b2a73c92f3be3d634a0c39b",
+          "ext": "zip",
+          "size": 933841913,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260313-ManA-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260313-ManA-Pos1.zip/container"
+          }
+        },
+        "260604-ManC-Pos2.zip": {
+          "id": "cb762b44-8842-48aa-bdfc-b7f0c076e140",
+          "checksum": "md5:0e64534e9a71c41f3f4d3f8b44458840",
+          "ext": "zip",
+          "size": 1466186018,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260604-ManC-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260604-ManC-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260604-ManC-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260604-ManC-Pos2.zip/container"
+          }
+        },
+        "260604-ManC-Pos5.zip": {
+          "id": "cf6eaa1c-d02e-4308-bf74-42d68b5b4d3a",
+          "checksum": "md5:91cb9775afde76fac2591ed7c6e19acf",
+          "ext": "zip",
+          "size": 458157357,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260604-ManC-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260604-ManC-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260604-ManC-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260604-ManC-Pos5.zip/container"
+          }
+        },
+        "260615-ManC-Pos2.zip": {
+          "id": "e87247a1-56e5-420a-8f6c-d4836ec813c3",
+          "checksum": "md5:21cf6b84653189dce0a009ce45fb10b3",
+          "ext": "zip",
+          "size": 15759616968,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260615-ManC-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos2.zip/container"
+          }
+        },
+        "260702-ManC-Pos1.zip": {
+          "id": "cf2e6668-1da0-4afe-b6dd-b18e99eacda4",
+          "checksum": "md5:44ad35a8390d00cfd460117cf853c8aa",
+          "ext": "zip",
+          "size": 1982793044,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260702-ManC-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260702-ManC-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260702-ManC-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260702-ManC-Pos1.zip/container"
+          }
+        },
+        "260717-ManC-Pos1.zip": {
+          "id": "6e05e84a-2e2c-47f0-aea7-7ca5d809d4ad",
+          "checksum": "md5:959f610ebc91a48e8eed1242dd545318",
+          "ext": "zip",
+          "size": 8769224124,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260717-ManC-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos1.zip/container"
+          }
+        },
+        "260717-ManC-Pos2.zip": {
+          "id": "1cbe5a61-81b3-4934-80eb-a0ed5bcde522",
+          "checksum": "md5:6ebb2fb39e6caaa9f2544e22a7bcfaa3",
+          "ext": "zip",
+          "size": 4746441066,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260717-ManC-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos2.zip/container"
+          }
+        },
+        "260717-ManC-Pos3.zip": {
+          "id": "78b9a48f-6680-4733-a5de-55b979894f3c",
+          "checksum": "md5:3d7a2d1b0527bf19ad8f52b872117913",
+          "ext": "zip",
+          "size": 15195674060,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260717-ManC-Pos3.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos3.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos3.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos3.zip/container"
+          }
+        },
+        "260811-ManB-Pos2.zip": {
+          "id": "b2d71c1c-54e8-4ceb-81f2-ad5b4f434ecf",
+          "checksum": "md5:5dfda7a850cf6f70aa6127ad750db492",
+          "ext": "zip",
+          "size": 11062333914,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260811-ManB-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos2.zip/container"
+          }
+        },
+        "260811-ManB-Pos4.zip": {
+          "id": "d2addaa8-cb76-479e-b3ea-90828acaf101",
+          "checksum": "md5:6f9b4e56efe2b078e38f478347897ca3",
+          "ext": "zip",
+          "size": 14250389528,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260811-ManB-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos4.zip/container"
+          }
+        },
+        "260811-ManB-Pos5.zip": {
+          "id": "1f204dd2-8bac-4c40-8731-e1349d7b947a",
+          "checksum": "md5:c8576d9d5bcdb14edb97850102336b64",
+          "ext": "zip",
+          "size": 2916396622,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260811-ManB-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260811-ManB-Pos5.zip/container"
+          }
+        },
+        "260818-ManD-Pos1.zip": {
+          "id": "3fc66a16-1b6e-41d1-bd70-a9c1923c5d29",
+          "checksum": "md5:399e34e2ea7e7266d413766b7648f310",
+          "ext": "zip",
+          "size": 6335053463,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260818-ManD-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos1.zip/container"
+          }
+        },
+        "260825-ManD-Pos3.zip": {
+          "id": "a745b68b-5526-4996-8cf8-cbbe168789e8",
+          "checksum": "md5:d840781d4bc1cace337f10e55e8fc6fb",
+          "ext": "zip",
+          "size": 8718550342,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260825-ManD-Pos3.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos3.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos3.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos3.zip/container"
+          }
+        },
+        "260825-ManD-Pos4.zip": {
+          "id": "03c4dee1-cd96-4cc7-9d3e-5808a352a3fa",
+          "checksum": "md5:22fe36672cbc4ff3fe5a8cb355058dc7",
+          "ext": "zip",
+          "size": 2393919611,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260825-ManD-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos4.zip/container"
+          }
+        },
+        "260825-ManD-Pos5.zip": {
+          "id": "e1412c08-6d52-41a6-a892-9fd99f4dc7a5",
+          "checksum": "md5:27556aafa9d13ca8c1b5a479fe6c5e77",
+          "ext": "zip",
+          "size": 6840567022,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260825-ManD-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos5.zip/container"
+          }
+        },
+        "260910-ManA-Pos5.zip": {
+          "id": "3cc9e2c1-f9e8-4dbb-88e9-2e4f07c856b4",
+          "checksum": "md5:ba218889e9767e83e1ebd37d0cd4685b",
+          "ext": "zip",
+          "size": 910063683,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260910-ManA-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260910-ManA-Pos5.zip/container"
+          }
+        },
+        "260615-ManC-Pos4.zip": {
+          "id": "6eec322e-217f-4742-a3a2-2a7cfa69a4b7",
+          "checksum": "md5:12a55f022daf0747572a621c449edd8d",
+          "ext": "zip",
+          "size": 11705293561,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260615-ManC-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos4.zip/container"
+          }
+        },
+        "260615-ManC-Pos5.zip": {
+          "id": "e00c552e-9973-4752-9925-3d72c3565397",
+          "checksum": "md5:a0d04ca1d47d007e5cd7353debabb3ea",
+          "ext": "zip",
+          "size": 18605310938,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260615-ManC-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260615-ManC-Pos5.zip/container"
+          }
+        },
+        "260624-ManC-Pos1.zip": {
+          "id": "377a1296-45e6-4e95-88e6-a07e37b29750",
+          "checksum": "md5:1780b77f032acc59fde59900a5df2edf",
+          "ext": "zip",
+          "size": 7277405591,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260624-ManC-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos1.zip/container"
+          }
+        },
+        "260624-ManC-Pos2.zip": {
+          "id": "eecba3a3-bee1-4374-8895-1715a9e6460c",
+          "checksum": "md5:ab25f6c5c1374d1d08204d0e6cd57dec",
+          "ext": "zip",
+          "size": 12014950438,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260624-ManC-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260624-ManC-Pos2.zip/container"
+          }
+        },
+        "260717-ManC-Pos4.zip": {
+          "id": "073a7586-8596-4246-9478-d99421456954",
+          "checksum": "md5:880633c1867d6e345470c5a4e89d8f0d",
+          "ext": "zip",
+          "size": 27748581275,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260717-ManC-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos4.zip/container"
+          }
+        },
+        "260717-ManC-Pos5.zip": {
+          "id": "e67fb4d1-1dcc-4d96-ad2d-330e2fa46a1c",
+          "checksum": "md5:30af60da273690276980550add5f176a",
+          "ext": "zip",
+          "size": 15333500507,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260717-ManC-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260717-ManC-Pos5.zip/container"
+          }
+        },
+        "260730-ManB-Pos1.zip": {
+          "id": "b7d06db3-8f7b-40ac-aff9-8675aacdeb2a",
+          "checksum": "md5:41708d800d7404a2e67636689ac6e3b6",
+          "ext": "zip",
+          "size": 168735378,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260730-ManB-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos1.zip/container"
+          }
+        },
+        "260730-ManB-Pos2.zip": {
+          "id": "9c4fd580-3ae6-42cb-b17d-aea8c2c73557",
+          "checksum": "md5:8cb5e3a187726cacdd145d4f45a962dd",
+          "ext": "zip",
+          "size": 688565153,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260730-ManB-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos2.zip/container"
+          }
+        },
+        "260730-ManB-Pos4.zip": {
+          "id": "8e6ea031-d333-4ca4-9d29-0ee39facb962",
+          "checksum": "md5:53fba2d52ccd33260d1cbf20427da55f",
+          "ext": "zip",
+          "size": 20868073432,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260730-ManB-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260730-ManB-Pos4.zip/container"
+          }
+        },
+        "260818-ManD-Pos2.zip": {
+          "id": "d14a9759-c261-4a58-adde-d28c90c8a8b6",
+          "checksum": "md5:85c9c3af8a83b4463eed2fe64e9fd702",
+          "ext": "zip",
+          "size": 1430629696,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260818-ManD-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos2.zip/container"
+          }
+        },
+        "260818-ManD-Pos3.zip": {
+          "id": "3c82fc01-7bd1-47ee-97f6-16c07bd63a6c",
+          "checksum": "md5:f7ff8c4c87ec65046a00c220b037811c",
+          "ext": "zip",
+          "size": 1311237758,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260818-ManD-Pos3.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos3.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos3.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos3.zip/container"
+          }
+        },
+        "260818-ManD-Pos4.zip": {
+          "id": "141b0762-3066-4f0b-80a1-6e8a0c1117cb",
+          "checksum": "md5:8f98c51ad4e72944070efebba9c0e60f",
+          "ext": "zip",
+          "size": 13733687818,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260818-ManD-Pos4.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos4.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos4.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos4.zip/container"
+          }
+        },
+        "260818-ManD-Pos5.zip": {
+          "id": "85ffc552-ad30-4ac4-bd68-e158ea02e387",
+          "checksum": "md5:53ff46ac8ad7c046ea684cc1dfeb8af5",
+          "ext": "zip",
+          "size": 7467802893,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260818-ManD-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260818-ManD-Pos5.zip/container"
+          }
+        },
+        "260916-ManA-Pos1.zip": {
+          "id": "87d92e9d-a771-4041-8e1a-3fa446a58494",
+          "checksum": "md5:ed0b0fb3bc400cb31651b45c77bdb27e",
+          "ext": "zip",
+          "size": 684951264,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260916-ManA-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos1.zip/container"
+          }
+        },
+        "260916-ManA-Pos2.zip": {
+          "id": "b71d36e3-ac24-4310-ab86-c3f60b0d80b3",
+          "checksum": "md5:aeaa7ed38b7e14c660130f652f67c41e",
+          "ext": "zip",
+          "size": 817509786,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260916-ManA-Pos2.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos2.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos2.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos2.zip/container"
+          }
+        },
+        "260916-ManA-Pos5.zip": {
+          "id": "a5535a26-03a1-41a8-b24d-8a6b7c0493a4",
+          "checksum": "md5:a0b54bc5e4ad2c139b42b977234c9cd5",
+          "ext": "zip",
+          "size": 936968751,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260916-ManA-Pos5.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos5.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos5.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260916-ManA-Pos5.zip/container"
+          }
+        },
+        "README.txt": {
+          "id": "b039af28-787d-43ff-a51c-b498e186a50f",
+          "checksum": "md5:19048517351a8581074761e227c6fd18",
+          "ext": "txt",
+          "size": 12898,
+          "mimetype": "text/plain",
+          "storage_class": "L",
+          "key": "README.txt",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/README.txt",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/README.txt/content"
+          }
+        },
+        "manifest.zip": {
+          "id": "48cbb518-b751-421e-a988-275d10bbf820",
+          "checksum": "md5:2f502e187f9de811123aaf22bb538fe5",
+          "ext": "zip",
+          "size": 2025820,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "manifest.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/manifest.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/manifest.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/manifest.zip/container"
+          }
+        },
+        "scripts.zip": {
+          "id": "031590bc-25bd-4a49-aca1-4ed03b19e616",
+          "checksum": "md5:2c1d1966deda420b3755301177b6e7ec",
+          "ext": "zip",
+          "size": 28128,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "scripts.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/scripts.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/scripts.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/scripts.zip/container"
+          }
+        },
+        "260825-ManD-Pos1.zip": {
+          "id": "1d2c2962-a821-4990-8dbb-b225d74d8f65",
+          "checksum": "md5:65866f36962db3b432fbec428ee505d5",
+          "ext": "zip",
+          "size": 8252041682,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260825-ManD-Pos1.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos1.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos1.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260825-ManD-Pos1.zip/container"
+          }
+        },
+        "260902-ManD-Pos3.zip": {
+          "id": "1bfd3fc4-ad08-4134-808e-4e5c9562cb53",
+          "checksum": "md5:bad7c660bce6bbfc3a5777c5f254491f",
+          "ext": "zip",
+          "size": 4612814576,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "260902-ManD-Pos3.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260902-ManD-Pos3.zip",
+            "content": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260902-ManD-Pos3.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/r9msd-3cg43/files/260902-ManD-Pos3.zip/container"
+          }
+        }
+      }
+    },
+    "media_files": {
+      "enabled": false,
+      "order": [],
+      "count": 0,
+      "total_bytes": 0,
+      "entries": {}
+    },
+    "status": "published",
+    "deletion_status": {
+      "is_deleted": false,
+      "status": "P"
+    },
+    "stats": {
+      "this_version": {
+        "views": 12,
+        "unique_views": 6,
+        "downloads": 7,
+        "unique_downloads": 4,
+        "data_volume": 3930222906.0
+      },
+      "all_versions": {
+        "views": 167,
+        "unique_views": 138,
+        "downloads": 4154,
+        "unique_downloads": 1252,
+        "data_volume": 37761075752341.0
+      }
+    },
+    "$schema": "local://datasets-v1.1.0.json",
+    "state": "published",
+    "state_timestamp": "2026-11-30T07:15:13.695877+00:00"
   },
   {
     "id": "datst.cd6zk-k0v44",
@@ -9222,18 +10617,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 65,
-        "unique_views": 61,
-        "downloads": 215,
-        "unique_downloads": 180,
-        "data_volume": 6580739897528.0
+        "views": 68,
+        "unique_views": 64,
+        "downloads": 222,
+        "unique_downloads": 185,
+        "data_volume": 6723818823120.0
       },
       "all_versions": {
-        "views": 96,
-        "unique_views": 91,
-        "downloads": 268,
-        "unique_downloads": 233,
-        "data_volume": 9428834396678.0
+        "views": 99,
+        "unique_views": 94,
+        "downloads": 275,
+        "unique_downloads": 238,
+        "data_volume": 9571913322270.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
