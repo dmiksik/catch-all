@@ -820,16 +820,16 @@
       "this_version": {
         "views": 14,
         "unique_views": 13,
-        "downloads": 523,
-        "unique_downloads": 398,
-        "data_volume": 123431112747771.0
+        "downloads": 530,
+        "unique_downloads": 403,
+        "data_volume": 129620925384167.0
       },
       "all_versions": {
         "views": 14,
         "unique_views": 13,
-        "downloads": 523,
-        "unique_downloads": 398,
-        "data_volume": 123431112747771.0
+        "downloads": 530,
+        "unique_downloads": 403,
+        "data_volume": 129620925384167.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -1362,7 +1362,7 @@
         {
           "funder": {
             "id": "01pv73b02",
-            "name": "Grantová agentura České republiky"
+            "name": "Czech Science Foundation"
           },
           "award": {
             "number": "GA24-12028S"
@@ -2368,18 +2368,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 31,
-        "unique_views": 26,
-        "downloads": 283,
-        "unique_downloads": 243,
-        "data_volume": 17970556608078.0
+        "views": 34,
+        "unique_views": 29,
+        "downloads": 284,
+        "unique_downloads": 244,
+        "data_volume": 17970556611302.0
       },
       "all_versions": {
-        "views": 31,
-        "unique_views": 26,
-        "downloads": 283,
-        "unique_downloads": 243,
-        "data_volume": 17970556608078.0
+        "views": 34,
+        "unique_views": 29,
+        "downloads": 284,
+        "unique_downloads": 244,
+        "data_volume": 17970556611302.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -2872,7 +2872,7 @@
         {
           "funder": {
             "id": "00y6khe77",
-            "name": "Ministerstvo zdravotnictví"
+            "name": "Ministry of Health"
           },
           "award": {
             "number": "NW24-08-00157"
@@ -3590,15 +3590,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 18,
-        "unique_views": 17,
+        "views": 20,
+        "unique_views": 19,
         "downloads": 124,
         "unique_downloads": 123,
         "data_volume": 4429891631871.0
       },
       "all_versions": {
-        "views": 18,
-        "unique_views": 17,
+        "views": 20,
+        "unique_views": 19,
         "downloads": 124,
         "unique_downloads": 123,
         "data_volume": 4429891631871.0
@@ -4042,7 +4042,7 @@
         {
           "funder": {
             "id": "00k4n6c32",
-            "name": "Evropská komise"
+            "name": "European Commission"
           },
           "award": {
             "number": "101081555",
@@ -4055,7 +4055,7 @@
         {
           "funder": {
             "id": "037n8p820",
-            "name": "Ministerstvo školství, mládeže a tělovýchovy"
+            "name": "Ministry of Education Youth and Sports"
           },
           "award": {
             "number": "EH22_008/0004605",
@@ -5169,18 +5169,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 19,
-        "unique_views": 18,
-        "downloads": 397,
-        "unique_downloads": 389,
-        "data_volume": 5225007945010.0
+        "views": 20,
+        "unique_views": 19,
+        "downloads": 400,
+        "unique_downloads": 392,
+        "data_volume": 5257823198562.0
       },
       "all_versions": {
-        "views": 19,
-        "unique_views": 18,
-        "downloads": 397,
-        "unique_downloads": 389,
-        "data_volume": 5225007945010.0
+        "views": 20,
+        "unique_views": 19,
+        "downloads": 400,
+        "unique_downloads": 392,
+        "data_volume": 5257823198562.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -5434,7 +5434,7 @@
         {
           "funder": {
             "id": "01pv73b02",
-            "name": "Grantová agentura České republiky"
+            "name": "Czech Science Foundation"
           },
           "award": {
             "number": "GX20-06873X",
@@ -5793,18 +5793,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 13,
-        "unique_views": 13,
-        "downloads": 98,
-        "unique_downloads": 66,
-        "data_volume": 2351464412948.0
+        "views": 14,
+        "unique_views": 14,
+        "downloads": 118,
+        "unique_downloads": 86,
+        "data_volume": 2786382379246.0
       },
       "all_versions": {
-        "views": 13,
-        "unique_views": 13,
-        "downloads": 98,
-        "unique_downloads": 66,
-        "data_volume": 2351464412948.0
+        "views": 14,
+        "unique_views": 14,
+        "downloads": 118,
+        "unique_downloads": 86,
+        "data_volume": 2786382379246.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -6067,7 +6067,7 @@
         {
           "funder": {
             "id": "01pv73b02",
-            "name": "Grantová agentura České republiky"
+            "name": "Czech Science Foundation"
           },
           "award": {
             "number": "GX20-06873X",
@@ -6424,18 +6424,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 15,
-        "unique_views": 13,
-        "downloads": 147,
-        "unique_downloads": 144,
-        "data_volume": 4483103727094.0
+        "views": 16,
+        "unique_views": 14,
+        "downloads": 162,
+        "unique_downloads": 158,
+        "data_volume": 4970442083084.0
       },
       "all_versions": {
-        "views": 15,
-        "unique_views": 13,
-        "downloads": 147,
-        "unique_downloads": 144,
-        "data_volume": 4483103727094.0
+        "views": 16,
+        "unique_views": 14,
+        "downloads": 162,
+        "unique_downloads": 158,
+        "data_volume": 4970442083084.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -6884,7 +6884,7 @@
         {
           "funder": {
             "id": "01pv73b02",
-            "name": "Grantová agentura České republiky"
+            "name": "Czech Science Foundation"
           },
           "award": {
             "number": "GA23-05845S",
@@ -7997,15 +7997,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 37,
-        "unique_views": 36,
+        "views": 38,
+        "unique_views": 37,
         "downloads": 1107,
         "unique_downloads": 1106,
         "data_volume": 6200389251493.0
       },
       "all_versions": {
-        "views": 37,
-        "unique_views": 36,
+        "views": 38,
+        "unique_views": 37,
         "downloads": 1107,
         "unique_downloads": 1106,
         "data_volume": 6200389251493.0
@@ -8263,7 +8263,7 @@
         {
           "funder": {
             "id": "04v0fk911",
-            "name": "Technologická agentura České republiky"
+            "name": "Technology Agency of the Czech Republic"
           },
           "award": {
             "number": "TN02000028"
@@ -8272,7 +8272,7 @@
         {
           "funder": {
             "id": "00k4n6c32",
-            "name": "Evropská komise"
+            "name": "European Commission"
           },
           "award": {
             "number": "857306"
@@ -8281,7 +8281,7 @@
         {
           "funder": {
             "id": "037n8p820",
-            "name": "Ministerstvo školství, mládeže a tělovýchovy"
+            "name": "Ministry of Education Youth and Sports"
           },
           "award": {
             "number": "CZ.02.1.01/0.0/0.0/17_043/0010085"
@@ -8290,7 +8290,7 @@
         {
           "funder": {
             "id": "00k4n6c32",
-            "name": "Evropská komise"
+            "name": "European Commission"
           },
           "award": {
             "number": "101112338",
@@ -8452,7 +8452,7 @@
             {
               "funder": {
                 "id": "04v0fk911",
-                "name": "Technologická agentura České republiky"
+                "name": "Technology Agency of the Czech Republic"
               },
               "award": {
                 "number": "TN02000028"
@@ -8461,7 +8461,7 @@
             {
               "funder": {
                 "id": "00k4n6c32",
-                "name": "Evropská komise"
+                "name": "European Commission"
               },
               "award": {
                 "number": "857306"
@@ -8470,7 +8470,7 @@
             {
               "funder": {
                 "id": "037n8p820",
-                "name": "Ministerstvo školství, mládeže a tělovýchovy"
+                "name": "Ministry of Education Youth and Sports"
               },
               "award": {
                 "number": "CZ.02.1.01/0.0/0.0/17_043/0010085"
@@ -9449,18 +9449,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 28,
-        "unique_views": 20,
-        "downloads": 233,
-        "unique_downloads": 205,
-        "data_volume": 1062868290515.0
+        "views": 36,
+        "unique_views": 28,
+        "downloads": 249,
+        "unique_downloads": 220,
+        "data_volume": 1074859806239.0
       },
       "all_versions": {
-        "views": 207,
-        "unique_views": 173,
-        "downloads": 6555,
-        "unique_downloads": 1552,
-        "data_volume": 43488320590410.0
+        "views": 220,
+        "unique_views": 186,
+        "downloads": 6580,
+        "unique_downloads": 1575,
+        "data_volume": 43514569112448.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -9940,7 +9940,7 @@
         {
           "funder": {
             "id": "037n8p820",
-            "name": "Ministerstvo školství, mládeže a tělovýchovy"
+            "name": "Ministry of Education Youth and Sports"
           },
           "award": {
             "number": "LM2018140",
@@ -9950,7 +9950,7 @@
         {
           "funder": {
             "id": "01pv73b02",
-            "name": "Grantová agentura České republiky"
+            "name": "Czech Science Foundation"
           },
           "award": {
             "number": "GF23-07040K",
@@ -9962,7 +9962,7 @@
         {
           "funder": {
             "id": "050dkka69",
-            "name": "CESNET"
+            "name": "CESNET, zájmové sdružení právnických osob"
           },
           "award": {
             "number": "752/2024",
@@ -10058,16 +10058,16 @@
       "this_version": {
         "views": 12,
         "unique_views": 11,
-        "downloads": 11,
-        "unique_downloads": 11,
-        "data_volume": 3234189263283.0
+        "downloads": 12,
+        "unique_downloads": 12,
+        "data_volume": 3528206469036.0
       },
       "all_versions": {
         "views": 12,
         "unique_views": 11,
-        "downloads": 11,
-        "unique_downloads": 11,
-        "data_volume": 3234189263283.0
+        "downloads": 12,
+        "unique_downloads": 12,
+        "data_volume": 3528206469036.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -10409,7 +10409,7 @@
         {
           "funder": {
             "id": "00k4n6c32",
-            "name": "Evropská komise"
+            "name": "European Commission"
           },
           "award": {
             "number": "871108"
@@ -10418,7 +10418,7 @@
         {
           "funder": {
             "id": "037n8p820",
-            "name": "Ministerstvo školství, mládeže a tělovýchovy"
+            "name": "Ministry of Education Youth and Sports"
           },
           "award": {
             "number": "LM2023038",
@@ -10617,18 +10617,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 100,
-        "unique_views": 83,
-        "downloads": 351,
-        "unique_downloads": 221,
-        "data_volume": 9600359360463.0
+        "views": 115,
+        "unique_views": 95,
+        "downloads": 390,
+        "unique_downloads": 237,
+        "data_volume": 10534081700232.0
       },
       "all_versions": {
-        "views": 140,
-        "unique_views": 120,
-        "downloads": 473,
-        "unique_downloads": 287,
-        "data_volume": 14373558086323.0
+        "views": 157,
+        "unique_views": 134,
+        "downloads": 517,
+        "unique_downloads": 308,
+        "data_volume": 15566935615177.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",

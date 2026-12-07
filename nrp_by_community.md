@@ -1,5 +1,6 @@
 | Community (ID) | Name | Records | Links (5 newest) |
 |---|---|---:|---|
+| `cc-uceeb` | Composite Construction – UCEEB, CTU | 0 | — |
 | `imc-cas` | IMC CAS | 1 | [3nvnc-kk729](https://datarepo.eosc.cz/datasets/records/3nvnc-kk729) |
 | `vsb-matur` | VSB-TUO, MATUR Community | 0 | — |
 | `heyrovsky` | J. Heyrovsky Institute Community | 85 | [307gc-gaf09](https://datarepo.eosc.cz/datasets/records/307gc-gaf09)<br>[573kv-9k138](https://datarepo.eosc.cz/datasets/records/573kv-9k138)<br>[5snzj-gdg66](https://datarepo.eosc.cz/datasets/records/5snzj-gdg66)<br>[8ma5s-qyv96](https://datarepo.eosc.cz/datasets/records/8ma5s-qyv96)<br>[72gk1-7mb53](https://datarepo.eosc.cz/datasets/records/72gk1-7mb53) |
