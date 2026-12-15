@@ -3592,16 +3592,16 @@
       "this_version": {
         "views": 25,
         "unique_views": 23,
-        "downloads": 180,
-        "unique_downloads": 179,
-        "data_volume": 6079657045675.0
+        "downloads": 188,
+        "unique_downloads": 187,
+        "data_volume": 6087617443103.0
       },
       "all_versions": {
         "views": 25,
         "unique_views": 23,
-        "downloads": 180,
-        "unique_downloads": 179,
-        "data_volume": 6079657045675.0
+        "downloads": 188,
+        "unique_downloads": 187,
+        "data_volume": 6087617443103.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -7997,15 +7997,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 41,
-        "unique_views": 39,
+        "views": 42,
+        "unique_views": 40,
         "downloads": 1115,
         "unique_downloads": 1114,
         "data_volume": 6255101531389.0
       },
       "all_versions": {
-        "views": 41,
-        "unique_views": 39,
+        "views": 42,
+        "unique_views": 40,
         "downloads": 1115,
         "unique_downloads": 1114,
         "data_volume": 6255101531389.0
@@ -9449,18 +9449,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 107,
-        "unique_views": 96,
-        "downloads": 6004,
-        "unique_downloads": 712,
-        "data_volume": 80846262141096.0
+        "views": 127,
+        "unique_views": 112,
+        "downloads": 9933,
+        "unique_downloads": 1001,
+        "data_volume": 128683573822535.0
       },
       "all_versions": {
-        "views": 300,
-        "unique_views": 263,
-        "downloads": 12533,
-        "unique_downloads": 2098,
-        "data_volume": 123537192976724.0
+        "views": 325,
+        "unique_views": 284,
+        "downloads": 16462,
+        "unique_downloads": 2387,
+        "data_volume": 171374504658163.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -10617,18 +10617,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 123,
-        "unique_views": 102,
-        "downloads": 397,
-        "unique_downloads": 242,
-        "data_volume": 11167762299613.0
+        "views": 135,
+        "unique_views": 112,
+        "downloads": 404,
+        "unique_downloads": 249,
+        "data_volume": 11427417516218.0
       },
       "all_versions": {
-        "views": 169,
-        "unique_views": 145,
-        "downloads": 524,
-        "unique_downloads": 313,
-        "data_volume": 16200616214558.0
+        "views": 182,
+        "unique_views": 156,
+        "downloads": 531,
+        "unique_downloads": 320,
+        "data_volume": 16460271431163.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
