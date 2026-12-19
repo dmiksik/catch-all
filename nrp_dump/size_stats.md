@@ -1,6 +1,6 @@
 ## Record Size Statistics
 
-- **Records with size:** 204
-- **Total volume:** 10.71 TB (11,772,326,309,542 B)
-- **Mean:** 53.74 GB (57,707,481,910 B)
-- **Median:** 72.47 MB (75,987,356 B)
+- **Records with size:** 207
+- **Total volume:** 10.71 TB (11,772,868,717,948 B)
+- **Mean:** 52.97 GB (56,873,761,922 B)
+- **Median:** 64.00 MB (67,111,459 B)
