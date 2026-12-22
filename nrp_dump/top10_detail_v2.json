@@ -820,16 +820,16 @@
       "this_version": {
         "views": 16,
         "unique_views": 15,
-        "downloads": 588,
-        "unique_downloads": 438,
-        "data_volume": 177587429393357.0
+        "downloads": 591,
+        "unique_downloads": 440,
+        "data_volume": 180680389912643.0
       },
       "all_versions": {
         "views": 16,
         "unique_views": 15,
-        "downloads": 588,
-        "unique_downloads": 438,
-        "data_volume": 177587429393357.0
+        "downloads": 591,
+        "unique_downloads": 440,
+        "data_volume": 180680389912643.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -3590,18 +3590,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 33,
-        "unique_views": 31,
-        "downloads": 238,
-        "unique_downloads": 237,
-        "data_volume": 7805814997029.0
+        "views": 34,
+        "unique_views": 32,
+        "downloads": 239,
+        "unique_downloads": 238,
+        "data_volume": 7805815000298.0
       },
       "all_versions": {
-        "views": 33,
-        "unique_views": 31,
-        "downloads": 238,
-        "unique_downloads": 237,
-        "data_volume": 7805814997029.0
+        "views": 34,
+        "unique_views": 32,
+        "downloads": 239,
+        "unique_downloads": 238,
+        "data_volume": 7805815000298.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -5188,6 +5188,661 @@
     "state_timestamp": "2026-06-19T19:57:47.973765+00:00"
   },
   {
+    "id": "xb22g-pvp16",
+    "created": "2026-12-22T11:01:11.070472+00:00",
+    "updated": "2026-12-22T11:01:11.260240+00:00",
+    "links": {
+      "self": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16",
+      "self_html": "https://datarepo.eosc.cz/datasets/records/xb22g-pvp16",
+      "doi": "https://doi.org/10.48700/xb22g-pvp16",
+      "self_doi": "https://doi.org/10.48700/xb22g-pvp16",
+      "self_doi_html": "https://datarepo.eosc.cz/doi/10.48700/xb22g-pvp16",
+      "reserve_doi": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/draft/pids/doi",
+      "parent": "https://datarepo.eosc.cz/api/datasets/3j4cy-bmq49",
+      "parent_html": "https://datarepo.eosc.cz/records/3j4cy-bmq49",
+      "parent_doi": "https://doi.org/10.48700/3j4cy-bmq49",
+      "parent_doi_html": "https://datarepo.eosc.cz/doi/10.48700/3j4cy-bmq49",
+      "self_iiif_manifest": "https://datarepo.eosc.cz/api/iiif/record:xb22g-pvp16/manifest",
+      "self_iiif_sequence": "https://datarepo.eosc.cz/api/iiif/record:xb22g-pvp16/sequence/default",
+      "files": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16/files",
+      "media_files": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16/media-files",
+      "archive": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16/files-archive",
+      "archive_media": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16/media-files-archive",
+      "latest": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16/versions/latest",
+      "latest_html": "https://datarepo.eosc.cz/datasets/records/xb22g-pvp16/latest",
+      "versions": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16/versions",
+      "record": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16",
+      "access_links": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/access/links",
+      "access_grants": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/access/grants",
+      "access_users": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/access/users",
+      "access_groups": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/access/groups",
+      "access_request": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/access/request",
+      "access": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/access",
+      "communities": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/communities",
+      "communities-suggestions": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/communities-suggestions",
+      "request_deletion": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/request-deletion",
+      "file_modification": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/file-modification",
+      "quota_increase": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/quota-increase",
+      "requests": "https://datarepo.eosc.cz/api/requests/?topic=record:xb22g-pvp16",
+      "applicable-requests": "https://datarepo.eosc.cz/api/requests/applicable?topic=record:xb22g-pvp16"
+    },
+    "revision_id": 5,
+    "parent": {
+      "id": "3j4cy-bmq49",
+      "access": {
+        "owned_by": {
+          "user": "225"
+        },
+        "settings": {
+          "allow_user_requests": false,
+          "allow_guest_requests": false,
+          "accept_conditions_text": null,
+          "secret_link_expiration": 0
+        }
+      },
+      "communities": {},
+      "pids": {
+        "doi": {
+          "identifier": "10.48700/3j4cy-bmq49",
+          "provider": "datacite",
+          "client": "datacite"
+        }
+      },
+      "workflow": null
+    },
+    "versions": {
+      "is_latest": true,
+      "index": 1
+    },
+    "is_published": true,
+    "is_draft": false,
+    "pids": {
+      "ark": {
+        "identifier": "ark:30788/d1xb22gpvp163",
+        "provider": "ark"
+      },
+      "doi": {
+        "identifier": "10.48700/xb22g-pvp16",
+        "provider": "datacite",
+        "client": "datacite"
+      },
+      "oai": {
+        "identifier": "oai:datarepo.eosc.cz:xb22g-pvp16",
+        "provider": "oai"
+      }
+    },
+    "metadata": {
+      "publication_date": "2026-12-18",
+      "title": "Dataset for average bipolar solar active region II",
+      "description": "<p>Source data files for the study published in a paper &Scaron;vanda et al., Average solar active region: II. Extrapolated magnetic field and response of the atmosphere, Astronomy and Astrophysics, preprint arXiv:2612.31684. The dataset contains the final ensemble-averaged FITS files of the datacubes capturing the evolution of the average normalised bipolar active region on the Sun in various physical quantities. The datacubes record the emergence and growth of this ensemble average obtained from averaging over 36 individual bipolar active regions in the following physical quantities: intensities in eight SDO/AIA channels: 1600, 304, 171, 131, 211, 193, 335, and 94 Angstrom, emission measured around temperatures 10^4.5, 10^5.0, 10^5.5, 10^6.0, and 10^6.5 Kelvin. Furthermore, datacubes with non-linear force-free-extrapolated vector magnetic field and electric current densities are given for a considered range of normalised times.&nbsp;&nbsp;</p>",
+      "publisher": "Astronomický ústav AV ČR, v.v.i.",
+      "additional_descriptions": [
+        {
+          "description": "<p>Multidimensional datacubes stored in the FITS (https://fits.gsfc.nasa.gov/fits_home.html) format. All necessary metadata are stored properly within the FITS header. In the cases of AIA and EM datacubes, the first dimension indicates the time (in normalised units), the second and the third the spatial dimensions (in normalised units following the \"image-ordering\" convention). Extrapolated magnetic field and electric-current density is stored separately for each normalised time, in the datacubes, the first dimension indicates the component of the vector quantity, the second and third the horizontal spatial dimension in the \"image-ordering\" convention, and the fourth dimension represents height (radial coordinate). All spatial coordinates are in normalised units. For proper axes scaling follow the corresponding CRPIXn and CDELTn keywords in the headers. The data are stored in physical units indicated by BUNIT keyword.</p>",
+          "type": {
+            "id": "technical-info",
+            "title": {
+              "cs": "Technická informace",
+              "en": "Technical Info"
+            }
+          },
+          "lang": {
+            "id": "eng",
+            "title": {
+              "cs": "angličtina",
+              "en": "English"
+            }
+          }
+        },
+        {
+          "description": "<p>A set of 36 carefully selected bipolar solar active regions was identified in the SDO/HMI archive. These active regions were normalised both in space in time. For the normalisation, key points were identified. In the time domain, the key points consisted of the time when a rapid emergence began, the second key time was the time when the maximum magnetic flux was registered. This allowed a linear normalisation of the time axis between 0 (emergence) and 1 (flux maximum). In the spatial domain, the key points consisted of (frame-by-frame detected) barycentres of both (leading and trailing) polarities of the active region. A final product of the average active region was obtained as an ensemble average of the normalised datacubes of the individual active regions, aligning on indicated key points both in time and space. Several observables were computed. This dataset contains observables from SDO/AIA instrument, the pseude-temperature maps from DEM inversions of those AIA maps, and NLFFF-extrapolated magnetic field with associated electric-current densities.&nbsp;</p>\n<div>For details of the data processing read associated paper.&nbsp;</div>",
+          "type": {
+            "id": "methods",
+            "title": {
+              "cs": "Metodologie",
+              "en": "Methods"
+            }
+          },
+          "lang": {
+            "id": "eng",
+            "title": {
+              "cs": "angličtina",
+              "en": "English"
+            }
+          }
+        }
+      ],
+      "creators": [
+        {
+          "person_or_org": {
+            "type": "personal",
+            "name": "Švanda, Michal",
+            "given_name": "Michal",
+            "family_name": "Švanda",
+            "identifiers": [
+              {
+                "identifier": "0000-0002-6345-1007",
+                "scheme": "orcid"
+              }
+            ]
+          }
+        }
+      ],
+      "dates": [
+        {
+          "date": "2026-12-18",
+          "type": {
+            "id": "available",
+            "title": {
+              "cs": "Datum zveřejnění",
+              "en": "Date Available"
+            }
+          }
+        }
+      ],
+      "subjects": [
+        {
+          "id": "ford:10308",
+          "subject": "Astronomy (including astrophysics, space science)",
+          "scheme": "FORD",
+          "props": {
+            "parents": "ford:10300",
+            "classification_code": "10308"
+          },
+          "identifiers": [
+            {
+              "identifier": "https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/10000/10300/10308",
+              "scheme": "url"
+            }
+          ]
+        }
+      ],
+      "funding": [
+        {
+          "funder": {
+            "id": "01pv73b02",
+            "name": "Czech Science Foundation"
+          },
+          "award": {
+            "number": "23-07633K"
+          }
+        }
+      ],
+      "resource_type": {
+        "id": "dataset",
+        "title": {
+          "cs": "Datová sada",
+          "en": "Dataset"
+        }
+      },
+      "related_resources": [
+        {
+          "publication_date": "2026",
+          "title": "Average solar active region: II. Extrapolated magnetic field and response of the atmosphere",
+          "publisher": "arXiv",
+          "identifiers": [
+            {
+              "identifier": "arXiv:2612.31684",
+              "scheme": "arxiv"
+            }
+          ],
+          "creators": [
+            {
+              "person_or_org": {
+                "type": "personal",
+                "name": "Švanda, M.",
+                "given_name": "M.",
+                "family_name": "Švanda"
+              },
+              "affiliations": [
+                {
+                  "name": "Astronomical Institute of the Czech Academy of Sciences"
+                },
+                {
+                  "name": "Astronomical Institute, Faculty of Mathematics and Physics, Charles University"
+                }
+              ]
+            },
+            {
+              "person_or_org": {
+                "type": "personal",
+                "name": "Zemanová, A.",
+                "given_name": "A.",
+                "family_name": "Zemanová"
+              },
+              "affiliations": [
+                {
+                  "name": "Astronomical Institute of the Czech Academy of Sciences"
+                }
+              ]
+            },
+            {
+              "person_or_org": {
+                "type": "personal",
+                "name": "Chifu, I.",
+                "given_name": "I.",
+                "family_name": "Chifu"
+              },
+              "affiliations": [
+                {
+                  "name": "Institute for Astrophysics and Geophysics Göttingen"
+                }
+              ]
+            },
+            {
+              "person_or_org": {
+                "type": "personal",
+                "name": "González, N. Bello",
+                "given_name": "N. Bello",
+                "family_name": "González"
+              },
+              "affiliations": [
+                {
+                  "name": "Institut für Sonnenphysik"
+                }
+              ]
+            }
+          ],
+          "dates": [
+            {
+              "date": "2026-12-18",
+              "type": {
+                "id": "submitted",
+                "title": {
+                  "cs": "Datum podání",
+                  "en": "Date Submitted"
+                }
+              }
+            },
+            {
+              "date": "2026-12-22",
+              "type": {
+                "id": "updated",
+                "title": {
+                  "cs": "Datum aktualizace",
+                  "en": "Date Updated"
+                }
+              }
+            },
+            {
+              "date": "2026-12",
+              "type": {
+                "id": "available",
+                "title": {
+                  "cs": "Datum zveřejnění",
+                  "en": "Date Available"
+                }
+              }
+            }
+          ],
+          "subjects": [
+            {
+              "subject": "Solar and Stellar Astrophysics (astro-ph.SR)"
+            },
+            {
+              "subject": "FOS: Physical sciences"
+            }
+          ],
+          "rights": [
+            {
+              "id": "cc-by-sa-4.0",
+              "title": {
+                "cs": "Creative Commons Uveďte původ-Zachovejte licenci 4.0 Mezinárodní licence",
+                "en": "Creative Commons Attribution Share Alike 4.0 International"
+              },
+              "description": {
+                "cs": "Umožňuje ostatním rozšiřovat odvozená díla pouze za podmínek identické či slučitelné licence, je nutné uvést autora. V češtině: Uveďte původ-Zachovejte licenci (v češtině dříve označováno jako Uveďte autora-Zachovejte licenci); v angličtině: Attribution-ShareAlike; zkratka CC BY-SA.",
+                "en": "Permits almost any use subject to providing credit and license notice. Frequently used for media assets and educational materials. The most common license for Open Access scientific publications. Not recommended for software."
+              },
+              "props": {
+                "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+                "scheme": "spdx"
+              }
+            }
+          ],
+          "resource_type": {
+            "id": "publication-preprint",
+            "title": {
+              "cs": "Preprint",
+              "en": "Preprint"
+            }
+          },
+          "relation_type": {
+            "id": "iscitedby",
+            "title": {
+              "cs": "je citován (čím)",
+              "en": "is cited by"
+            }
+          },
+          "imported_from": "https://doi.org/10.48550/arxiv.2612.31684"
+        }
+      ],
+      "rights": [
+        {
+          "id": "cc-by-sa-4.0",
+          "title": {
+            "cs": "Creative Commons Uveďte původ-Zachovejte licenci 4.0 Mezinárodní licence",
+            "en": "Creative Commons Attribution Share Alike 4.0 International"
+          },
+          "description": {
+            "cs": "Umožňuje ostatním rozšiřovat odvozená díla pouze za podmínek identické či slučitelné licence, je nutné uvést autora. V češtině: Uveďte původ-Zachovejte licenci (v češtině dříve označováno jako Uveďte autora-Zachovejte licenci); v angličtině: Attribution-ShareAlike; zkratka CC BY-SA.",
+            "en": "Permits almost any use subject to providing credit and license notice. Frequently used for media assets and educational materials. The most common license for Open Access scientific publications. Not recommended for software."
+          },
+          "props": {
+            "url": "https://creativecommons.org/licenses/by-sa/4.0/",
+            "scheme": "spdx"
+          }
+        }
+      ]
+    },
+    "custom_fields": {},
+    "access": {
+      "record": "public",
+      "files": "public",
+      "embargo": {
+        "active": false,
+        "reason": null
+      },
+      "status": "open"
+    },
+    "files": {
+      "enabled": true,
+      "order": [],
+      "count": 15,
+      "total_bytes": 700882192982,
+      "entries": {
+        "B.zip": {
+          "id": "501ef363-8d47-4d06-9d09-ce7eee25a616",
+          "checksum": "md5:6be2828ecb4a6884eee7f1f1336f22bd",
+          "ext": "zip",
+          "size": 352037535376,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "B.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/B.zip",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/B.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/B.zip/container"
+          }
+        },
+        "EM_Q4.5.fits": {
+          "id": "ab4fa106-f02d-444a-bebc-51a592a5aed7",
+          "checksum": "md5:d35ac321ac1189af37c8c4c80b693ca6",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "EM_Q4.5.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q4.5.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q4.5.fits/content"
+          }
+        },
+        "EM_Q5.0.fits": {
+          "id": "719e0117-95aa-44d8-8929-dd11ba83cd7d",
+          "checksum": "md5:dc2bff51773abe3f7d0bd2c67908246b",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "EM_Q5.0.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q5.0.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q5.0.fits/content"
+          }
+        },
+        "EM_Q5.5.fits": {
+          "id": "44dda11d-cb78-4df2-96cf-b1dfec616d7c",
+          "checksum": "md5:ca6022c8ab9dc62273a329c5356efaaf",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "EM_Q5.5.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q5.5.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q5.5.fits/content"
+          }
+        },
+        "EM_Q6.0.fits": {
+          "id": "bc21e37b-52a5-42e8-a1b6-faa5318814fe",
+          "checksum": "md5:aa3cbb0094e0401586f224a8a3ca41b6",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "EM_Q6.0.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q6.0.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q6.0.fits/content"
+          }
+        },
+        "EM_Q6.5.fits": {
+          "id": "f4fdd7df-3c98-4a74-aaf8-a6b1e49a7031",
+          "checksum": "md5:517f0a40a8cf12ddadb81ffaa5903b4f",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "EM_Q6.5.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q6.5.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/EM_Q6.5.fits/content"
+          }
+        },
+        "J.zip": {
+          "id": "384372a3-36f6-468b-b997-2d3774c142f9",
+          "checksum": "md5:f7d54eaff0de693f4baf1beae4de796d",
+          "ext": "zip",
+          "size": 344520000646,
+          "mimetype": "application/zip",
+          "storage_class": "L",
+          "key": "J.zip",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/J.zip",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/J.zip/content",
+            "container": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/J.zip/container"
+          }
+        },
+        "aia_131.fits": {
+          "id": "e6be3441-e3fd-4085-b3cc-f6cc495e9b19",
+          "checksum": "md5:2157acfb60e5ef6797f7baee9acf5ec0",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "aia_131.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_131.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_131.fits/content"
+          }
+        },
+        "aia_1600.fits": {
+          "id": "41998eb4-694c-448b-88a8-fe3a36a0e538",
+          "checksum": "md5:f5e411c45dfac6dfee12284a1e23594c",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "aia_1600.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_1600.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_1600.fits/content"
+          }
+        },
+        "aia_171.fits": {
+          "id": "b5b33d8e-5d3d-4faa-89d0-533809b4eeb2",
+          "checksum": "md5:95f0e978b098df2caeff5002e77fc7e4",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "aia_171.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_171.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_171.fits/content"
+          }
+        },
+        "aia_193.fits": {
+          "id": "7d4edb4c-ba93-4259-b621-3d8f3027dcf9",
+          "checksum": "md5:ef9f01f448be9e4a45acdbd9cb79a904",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "aia_193.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_193.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_193.fits/content"
+          }
+        },
+        "aia_211.fits": {
+          "id": "5aed8af7-0a06-4e44-9005-14fb8c2a8284",
+          "checksum": "md5:f3124fc3493a28db6cce2cf80768de12",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "aia_211.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_211.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_211.fits/content"
+          }
+        },
+        "aia_304.fits": {
+          "id": "d9a5ab2e-5bda-444b-bb1e-083d9a70bb89",
+          "checksum": "md5:96a19ef20016439602947df32d51b1ad",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "aia_304.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_304.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_304.fits/content"
+          }
+        },
+        "aia_335.fits": {
+          "id": "835c6d5e-bf22-4c91-bd85-000c143a5e72",
+          "checksum": "md5:64ab7910d3c30299582e807d9965a1cb",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "aia_335.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_335.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_335.fits/content"
+          }
+        },
+        "aia_94.fits": {
+          "id": "ea5fd285-955a-455a-b495-d08adeb9ada8",
+          "checksum": "md5:0f1a4012ba7bb3a4b9fb5d2501b62191",
+          "ext": "fits",
+          "size": 332665920,
+          "mimetype": "image/fits",
+          "storage_class": "L",
+          "key": "aia_94.fits",
+          "metadata": {},
+          "access": {
+            "hidden": false
+          },
+          "links": {
+            "self": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_94.fits",
+            "content": "https://datarepo.eosc.cz/api/records/xb22g-pvp16/files/aia_94.fits/content"
+          }
+        }
+      }
+    },
+    "media_files": {
+      "enabled": false,
+      "order": [],
+      "count": 0,
+      "total_bytes": 0,
+      "entries": {}
+    },
+    "status": "published",
+    "deletion_status": {
+      "is_deleted": false,
+      "status": "P"
+    },
+    "stats": {
+      "this_version": {
+        "views": 2,
+        "unique_views": 1,
+        "downloads": 0,
+        "unique_downloads": 0,
+        "data_volume": 0.0
+      },
+      "all_versions": {
+        "views": 2,
+        "unique_views": 1,
+        "downloads": 0,
+        "unique_downloads": 0,
+        "data_volume": 0.0
+      }
+    },
+    "$schema": "local://datasets-v1.1.0.json",
+    "state": "published",
+    "state_timestamp": "2026-12-22T11:01:11.076629+00:00"
+  },
+  {
     "id": "datst.3q9we-bks74",
     "created": "2022-01-28T09:47:38.309898+00:00",
     "updated": "2026-06-23T11:04:19.121205+00:00",
@@ -6424,18 +7079,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 45,
-        "unique_views": 42,
-        "downloads": 184,
-        "unique_downloads": 180,
-        "data_volume": 5601865785726.0
+        "views": 46,
+        "unique_views": 43,
+        "downloads": 187,
+        "unique_downloads": 183,
+        "data_volume": 5697937528947.0
       },
       "all_versions": {
-        "views": 45,
-        "unique_views": 42,
-        "downloads": 184,
-        "unique_downloads": 180,
-        "data_volume": 5601865785726.0
+        "views": 46,
+        "unique_views": 43,
+        "downloads": 187,
+        "unique_downloads": 183,
+        "data_volume": 5697937528947.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -7997,18 +8652,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 52,
-        "unique_views": 49,
-        "downloads": 1177,
-        "unique_downloads": 1176,
-        "data_volume": 6598450145827.0
+        "views": 53,
+        "unique_views": 50,
+        "downloads": 1238,
+        "unique_downloads": 1237,
+        "data_volume": 6941649803800.0
       },
       "all_versions": {
-        "views": 52,
-        "unique_views": 49,
-        "downloads": 1177,
-        "unique_downloads": 1176,
-        "data_volume": 6598450145827.0
+        "views": 53,
+        "unique_views": 50,
+        "downloads": 1238,
+        "unique_downloads": 1237,
+        "data_volume": 6941649803800.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -8022,6 +8677,7 @@
     "links": {
       "self": "https://datarepo.eosc.cz/api/datasets/r9msd-3cg43",
       "self_html": "https://datarepo.eosc.cz/datasets/records/r9msd-3cg43",
+      "preview_html": "https://datarepo.eosc.cz/datasets/records/r9msd-3cg43?preview=1",
       "doi": "https://doi.org/10.48700/r9msd-3cg43",
       "self_doi": "https://doi.org/10.48700/r9msd-3cg43",
       "self_doi_html": "https://datarepo.eosc.cz/doi/10.48700/r9msd-3cg43",
@@ -9449,18 +10105,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 229,
-        "unique_views": 204,
-        "downloads": 12580,
-        "unique_downloads": 1817,
-        "data_volume": 154520627120924.0
+        "views": 250,
+        "unique_views": 221,
+        "downloads": 12846,
+        "unique_downloads": 1869,
+        "data_volume": 156143771680388.0
       },
       "all_versions": {
-        "views": 438,
-        "unique_views": 386,
-        "downloads": 19121,
-        "unique_downloads": 3215,
-        "data_volume": 197364669862129.0
+        "views": 465,
+        "unique_views": 407,
+        "downloads": 19423,
+        "unique_downloads": 3301,
+        "data_volume": 199671464651342.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -10073,566 +10729,5 @@
     "$schema": "local://datasets-v1.1.0.json",
     "state": "published",
     "state_timestamp": "2026-06-19T13:55:15.892216+00:00"
-  },
-  {
-    "id": "wfq68-5h855",
-    "created": "2026-10-29T13:52:44.626485+00:00",
-    "updated": "2026-11-13T14:50:28.247026+00:00",
-    "links": {
-      "self": "https://datarepo.eosc.cz/api/datasets/wfq68-5h855",
-      "self_html": "https://datarepo.eosc.cz/datasets/records/wfq68-5h855",
-      "doi": "https://doi.org/10.48700/wfq68-5h855",
-      "self_doi": "https://doi.org/10.48700/wfq68-5h855",
-      "self_doi_html": "https://datarepo.eosc.cz/doi/10.48700/wfq68-5h855",
-      "reserve_doi": "https://datarepo.eosc.cz/api/records/wfq68-5h855/draft/pids/doi",
-      "parent": "https://datarepo.eosc.cz/api/datasets/j8fyb-8pr56",
-      "parent_html": "https://datarepo.eosc.cz/records/j8fyb-8pr56",
-      "parent_doi": "https://doi.org/10.48700/j8fyb-8pr56",
-      "parent_doi_html": "https://datarepo.eosc.cz/doi/10.48700/j8fyb-8pr56",
-      "self_iiif_manifest": "https://datarepo.eosc.cz/api/iiif/record:wfq68-5h855/manifest",
-      "self_iiif_sequence": "https://datarepo.eosc.cz/api/iiif/record:wfq68-5h855/sequence/default",
-      "files": "https://datarepo.eosc.cz/api/datasets/wfq68-5h855/files",
-      "media_files": "https://datarepo.eosc.cz/api/datasets/wfq68-5h855/media-files",
-      "archive": "https://datarepo.eosc.cz/api/datasets/wfq68-5h855/files-archive",
-      "archive_media": "https://datarepo.eosc.cz/api/datasets/wfq68-5h855/media-files-archive",
-      "latest": "https://datarepo.eosc.cz/api/datasets/wfq68-5h855/versions/latest",
-      "latest_html": "https://datarepo.eosc.cz/datasets/records/wfq68-5h855/latest",
-      "versions": "https://datarepo.eosc.cz/api/datasets/wfq68-5h855/versions",
-      "record": "https://datarepo.eosc.cz/api/datasets/wfq68-5h855",
-      "access_links": "https://datarepo.eosc.cz/api/records/wfq68-5h855/access/links",
-      "access_grants": "https://datarepo.eosc.cz/api/records/wfq68-5h855/access/grants",
-      "access_users": "https://datarepo.eosc.cz/api/records/wfq68-5h855/access/users",
-      "access_groups": "https://datarepo.eosc.cz/api/records/wfq68-5h855/access/groups",
-      "access_request": "https://datarepo.eosc.cz/api/records/wfq68-5h855/access/request",
-      "access": "https://datarepo.eosc.cz/api/records/wfq68-5h855/access",
-      "communities": "https://datarepo.eosc.cz/api/records/wfq68-5h855/communities",
-      "communities-suggestions": "https://datarepo.eosc.cz/api/records/wfq68-5h855/communities-suggestions",
-      "request_deletion": "https://datarepo.eosc.cz/api/records/wfq68-5h855/request-deletion",
-      "file_modification": "https://datarepo.eosc.cz/api/records/wfq68-5h855/file-modification",
-      "quota_increase": "https://datarepo.eosc.cz/api/records/wfq68-5h855/quota-increase",
-      "requests": "https://datarepo.eosc.cz/api/requests/?topic=record:wfq68-5h855",
-      "applicable-requests": "https://datarepo.eosc.cz/api/requests/applicable?topic=record:wfq68-5h855"
-    },
-    "revision_id": 8,
-    "parent": {
-      "id": "j8fyb-8pr56",
-      "access": {
-        "owned_by": {
-          "user": "44"
-        },
-        "settings": {
-          "allow_user_requests": false,
-          "allow_guest_requests": false,
-          "accept_conditions_text": null,
-          "secret_link_expiration": 0
-        }
-      },
-      "communities": {},
-      "pids": {
-        "doi": {
-          "identifier": "10.48700/j8fyb-8pr56",
-          "provider": "datacite",
-          "client": "datacite"
-        }
-      },
-      "workflow": "individual"
-    },
-    "versions": {
-      "is_latest": true,
-      "index": 2
-    },
-    "is_published": true,
-    "is_draft": false,
-    "pids": {
-      "doi": {
-        "identifier": "10.48700/wfq68-5h855",
-        "provider": "datacite",
-        "client": "datacite"
-      },
-      "oai": {
-        "identifier": "oai:datarepo.eosc.cz:wfq68-5h855",
-        "provider": "oai"
-      }
-    },
-    "metadata": {
-      "publication_date": "2026-10-29",
-      "title": "Red mark syndrom disease video data",
-      "publisher": "Jihočeská univerzita v Českých Budějovicích",
-      "additional_descriptions": [
-        {
-          "description": "<p class=\"MsoNormal\"><span>The dataset consists\nof the video records of the rainbow trout in three cultivation units infected\nby Red mark syndrome disease (RMS). The videos were recorded by the digital\ncamera placed in the cultivation tank's waterproof box. Each video is 30\nminutes long. The records were taken during 3 months. Two tanks, TANK_01 and TANK_03\ncontain infected fish. TANK_20 contains control non-infected fish. The dataset\ndocuments the progress of the RMS visible signs on the fish skin from early to\nlate stages. The dataset was used to develop a remote early warning system for\nautomatic disease detection in aquaculture production.&nbsp;</span>It can be used\nfor the studies in the filed of automation of aquaculture: fish individual identification,\ndisease analysis, fish behavior analysis, or fish detection.&nbsp;</p>",
-          "type": {
-            "id": "abstract",
-            "title": {
-              "cs": "Abstrakt",
-              "en": "Abstract"
-            }
-          },
-          "lang": {
-            "id": "eng",
-            "title": {
-              "cs": "angličtina",
-              "en": "English"
-            }
-          }
-        },
-        {
-          "description": "<p class=\"MsoNormal\"><b>Experimental animals</b></p>\n\n<p class=\"MsoNormal\">The rainbow trout (Oncorhynchus mykiss) used in the study\nwere hatched at DTU and raised under pathogen-free conditions. At a size of\naround 50 g, they were individually tagged with&nbsp;a passive integrated\ntransponder (PIT) tag in the dorsal musculature under anaesthesia. Before\nexperimentation, they were moved to the infection unit at DTU. The infection\nwas caused by cohabitation with RMS-affected seeder rainbow trout. The size of\nthe 29 seeders used for the experiment was 203±26 g,&nbsp;25±1.2 cm. A total of\n180 healthy&nbsp;rainbow trout were used (160±38 g, &nbsp;22.9±1.7 cm at the\nstart of the experiment and 348±85 g, 29±1.8 cm at the end on day 83). One\nhundred twenty were infected by cohabitation, and 60 were non-infected\ncontrols. The seeders were produced 61 days before the cohabitation with the\nexperimental fish. The cohabitation of the 29 seeders and 120 cohabitants\nwas&nbsp;from&nbsp;20.9.2023&nbsp;to&nbsp;4.10.2023 when&nbsp;the seeders were\nremoved.&nbsp;The 120&nbsp;cohabitants&nbsp;were subsequently divided into two\nexperimental tanks&nbsp;(tank TANK_01 and TANK_03). A third similar tank was\nused for 60 uninfected fish as a control group (tank TANK_20). See the detailed\nschedule in&nbsp;Figure 1.&nbsp;[PC1]&nbsp;All fish were kept in flow-through\n1m3 tanks supplied with a flow of fresh water at a rate of ~130 L/h. Water\ntemperature was 12.0+/-0.5 °C, the light regime was 12:12 h light: dark, and\nthe fish were fed commercial 3mm pellets at a rate of 1% total body weight\ndaily using clock feeders. One fish per tank was humanely euthanised at\ntwo-week intervals, and skin lesions were sampled for histological confirmation\nof RMS. The experiment was terminated on 12.12.2023. The experiment was\nconducted under the animal experimentation license 2019-15-0201-00159-C2 issued\nby the Danish Animal Experiments Inspectorate. The fish was sacrificed at the\nend of the experiment.</p>\n\n<h2></h2>\n\n<p class=\"MsoNormal\">&nbsp;</p>\n\n<p class=\"MsoNormal\">Figure&nbsp;1. Experimental schedule.</p>\n\n<p class=\"MsoNormal\"><b>RMS symptoms</b></p>\n\n<p class=\"MsoNormal\">RMS is a skin disease, and the primary clinical\nmanifestation is characteristic changes in the mucosal surface of the fish. The\ninitial symptoms are often subtle and may appear as lighter patches of skin.\nThese changes usually have a dorsoventrally elongated shape if found on the\nflanks. They gradually develop a pinkish hue and turn bright red in later\nstages (see Figure 2). Lesions are typically from 2 to 10 cm in diameter. Apart\nfrom the colour change (due to hyperemia/haemorrhaging), hallmark pathological\nsigns of RMS are oedema (raised skin) and scale loss (due to resorption) at\nmore advanced stages of lesion development. Ulcers can develop in severe cases,\noften as a result of secondary bacterial infections. This complicates the\ncourse of the disease and potentially results in fish mortality if therapeutic\nmeasures are not initiated in time (Galeotti et al., 2021), but it also\njeopardises a correct diagnosis. However, in the semi-controlled model at DTU,\nulceration is rare.</p>\n\n<p class=\"MsoNormal\">&nbsp;</p>\n\n<p class=\"MsoNormal\"></p>\n\n<p class=\"MsoNormal\">Figure&nbsp;2. Examples of RMS visual symptoms. Left – early\nsymptom (6 weeks after cohabitation&nbsp;[PC2]&nbsp;), light spot on the body,\nMiddle – the pinkish spot (8 weeks after cohabitation), Right – late symptom,\ndark red large lesion with missing scales (10 weeks after cohabitation).</p>\n\n<p class=\"MsoNormal\"><b>Fish video records</b></p>\n\n<p class=\"MsoNormal\">The video records simulated the real fish cultivation\nconditions similar to those in fish production. Videos were recorded at regular\nintervals (every few days, 2-6 times per week) using an RGB digital camera\n(See3CAM_CU27) submerged in the housing in the fish tank, ensuring consistent\nmonitoring of symptom progression throughout the experiment, see Figure 1. The\nHD resolution of 1280 &nbsp;× 720 pixels and a frame rate of 80 fps were used\nfor video recording. The camera in housing was placed on a plastic tube holder;\nsee&nbsp;Figure 3. The camera was placed in a waterproof transparent plastic\nbox connected by an optical USB cable to the recording computer. The secure\nholder enables removing the camera from the tank during tank maintenance. The\nholder was equipped with a water-resistant LED light (20W, 5500K). Lighting was\nused to improve visibility in the tank, maximising overall image quality and\nincreasing camera framerate. Both the light and the camera were remotely\ncontrolled from the computer. The light was switched on only during the\nrecording period.</p>\n\n<p class=\"MsoNormal\">&nbsp;</p>\n\n<p class=\"MsoNormal\">&nbsp;</p>\n\n<p class=\"MsoNormal\"></p>\n\n<p class=\"MsoNormal\">Figure 3. Left – The camera system consists of a plastic\nholder, an LED light, and the camera enclosed in a waterproof transparent box.\nRight – the top view of the tank with the fish.</p>\n\n<p class=\"MsoNormal\">All three tanks (two with infected fish and one control\ntank) were equipped with the camera system. The video recording started on\nOctober 9, five days after the seeders were removed. The earlier period was not\nrecorded because no RMS symptoms were expected (based on the knowledge of RMS\ndevelopment). The thirty-minute video records were taken during the whole\nexperiment for all tanks. Four video records were taken for the control tank,\nand forty video records were taken for two tanks with infected fish. The last\nvideo records were captured on December 10, two days before the last evaluation\nand experiment termination. In total, 44 video records (22 hours) of fish\nswimming were recorded. The fish freely moved in front of the camera. The\ncameras were focused at a distance greater than 15 cm to optimise the field of\nview and maintain focus on the majority of the fish swimming in the\ntank,&nbsp;Figure 4.</p>\n\n<p class=\"MsoNormal\"></p>\n\n<p class=\"MsoNormal\">Figure 4. Examples of underwater video records from the\ncamera system. The two images demonstrate the difference in the illumination\nconditions.</p>\n\n<p class=\"MsoNormal\"><b>Data preprocessing and annotation</b></p>\n\n<p class=\"MsoNormal\">Video recordings were preprocessed and manually annotated to\nprepare data for training the CNN-based detector. Providing ground-truth data\nenabled reliable localisation and identification of the progress of visual\nsigns on the fish skin at different stages. This process generated Video Image\nDataset (VID).</p>\n\n<p class=\"MsoNormal\">The VID images dataset was extracted from videos to create a\ndataset for model training from video records. All video records were manually\nchecked in the VirtualDub software, and the frame with visible signs on the\nfish was determined. When the sign was visible, the short track was used to\nextract every 10th&nbsp;frame. These frames represent the fish with visible\nsigns at different positions, orientations, and rotations and&nbsp;with light\nreflections on the fish's body. These parameters change during the fish's swimming,\nand the training dataset should consist of the images under the different\nconditions to generalise well. The same five classes used for still image\nannotation were used for video image annotation. The total number of annotated\nimages was 1991. The fish bodies were also annotated for the VID dataset to\nenable a more detailed analysis of the video record. The whole fish body\nrectangle, fish eye rectangle and dorsal fin rectangle were annotated for the\nfish with annotated signs of early or late RMS, see&nbsp;Figure 5. This triplet\nwas annotated only if all three parts were visible. In total, 1500 fish were\nannotated. The number of early RMS was 1426, and the number of late RMS was\n688.</p>\n\n<p class=\"MsoNormal\"></p>\n\n<p class=\"MsoNormal\">Figure&nbsp;5. Annotated images from short video sequence of\nearly RMS symptoms on one fish. The early RMS (green), fish (pink), eye (red),\ndorsal fin (orange) and snout/lower jaw (dark green) was annotated on all\nimages.</p>",
-          "type": {
-            "id": "methods",
-            "title": {
-              "cs": "Metodologie",
-              "en": "Methods"
-            }
-          },
-          "lang": {
-            "id": "eng",
-            "title": {
-              "cs": "angličtina",
-              "en": "English"
-            }
-          }
-        },
-        {
-          "description": "<div>\n<div>\n<p class=\"MsoNormal\">The dataset is stored in four ZIP files.</p>\n<p class=\"MsoNormal\">TANK_01.zip</p>\n<p class=\"MsoNormal\">TANK_03.zip</p>\n<p class=\"MsoNormal\">TANK_20.zip</p>\n<p class=\"MsoNormal\">Images from videos.zip</p>\n<p class=\"MsoNormal\">Images and annotations.zip</p>\n<p class=\"MsoNormal\">PIT-Tanks-Dates.xlsx</p>\n<p class=\"MsoNormal\">videos.xlsx</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">TANK_01.zip - contains 17 video (mp4 files). The name of the file represents the date and time of the recording. Each file is 30 minutes long with the resolution of 1270*720, 80fps, H264 codec.&nbsp;</p>\n<p class=\"MsoNormal\">&nbsp; &nbsp; &nbsp; &nbsp; - The file 20231129-190001.mp4 was recorded by different settings - 1920*1080, 60fps</p>\n<p class=\"MsoNormal\">&nbsp; &nbsp; &nbsp; &nbsp; -&nbsp;The file&nbsp;20231130-220508.mp4&nbsp;was recorded by different settings - 1920*1080, 60fps</p>\n<p class=\"MsoNormal\">&nbsp; &nbsp; &nbsp; &nbsp; -&nbsp;The file&nbsp;20231205-185541.mp4&nbsp;was recorded by different settings - 55 minutes long</p>\n<p class=\"MsoNormal\">&nbsp; &nbsp; &nbsp; &nbsp; - The file&nbsp;20231206-194522.mp4 need not to be read properly</p>\n<p class=\"MsoNormal\"><br><br></p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">TANK_03.zip - contains 23 video (mp4 files). The name of the file represents the date and time of the recording. Each file is 30 minutes long with the resolution of 1270*720, 80fps, H264 codec.&nbsp;</p>\n<p class=\"MsoNormal\">&nbsp; &nbsp; &nbsp; &nbsp; - The file 20231127-161610.mp4 was recorded by different settings - 1920*1080, 60fps</p>\n<p class=\"MsoNormal\">&nbsp; &nbsp; &nbsp; &nbsp; -&nbsp;The file&nbsp;20231204-192209.mp4 was recorded by different settings - 47 minutes long</p>\n<p class=\"MsoNormal\">&nbsp; &nbsp; &nbsp; &nbsp; -&nbsp;The file&nbsp;20231107-174838.mp4 was recorded by different settings - 46 minutes long</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">TANK_20.zip - contains 4 video (mp4 files). The name of the file represents the date and time of the recording. Each file is 30 minutes long with the resolution of 1270*720, 80fps, H264 codec.&nbsp;</p>\n<p class=\"MsoNormal\">&nbsp; &nbsp; &nbsp; &nbsp; -&nbsp;The file&nbsp;20231024-171335.mp4 was recorded by different settings - 59 minutes long</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">Images from videos.zip &ndash; contains three subdirectories: TANK_01, TANK_03, andTANK_20. Each subdirectory contains subdirectories with the images selected from the particular video file of the tank. The name of subdirectory corresponds to the name of video file the images were selected from. The sub sub directory contain the images in png image format. The description of image selection is provided in Metodologie part of the dataset description.</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">Images and annotations.zip &ndash; it contains two folders:</p>\n<p class=\"MsoListParagraphCxSpFirst\">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; RMS only</p>\n<p class=\"MsoListParagraphCxSpMiddle\">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; RMS+fish</p>\n<p class=\"MsoListParagraphCxSpMiddle\">&nbsp;</p>\n<p class=\"MsoListParagraphCxSpLast\">-&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp; Each folder contains images subfolder, labels subfolder and classes.txt file. These files contain the all images selected form the video files and manually annotated by 6 or 9 classes. The format of annotation is YOLO bounding boxes. The description of image annotation is provided in Metodologie part of the dataset description.</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\"><span>The file PIT-Tanks-Dates.xlsx contains the information about the fish examinations, tanks and associated PIT tags. The user can find the tank number and period when the fish was present in the particular tank.</span></p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\"><span>The videos.xlsx file contains the list of video records for particular tank</span></p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n<p class=\"MsoNormal\">&nbsp;</p>\n</div>\n</div>",
-          "type": {
-            "id": "technical-info",
-            "title": {
-              "cs": "Technická informace",
-              "en": "Technical Info"
-            }
-          },
-          "lang": {
-            "id": "eng",
-            "title": {
-              "cs": "angličtina",
-              "en": "English"
-            }
-          }
-        }
-      ],
-      "creators": [
-        {
-          "person_or_org": {
-            "type": "personal",
-            "name": "Císař, Petr",
-            "given_name": "Petr",
-            "family_name": "Císař",
-            "identifiers": [
-              {
-                "identifier": "0000-0002-5129-3208",
-                "scheme": "orcid"
-              }
-            ]
-          },
-          "affiliations": [
-            {
-              "id": "050jqn596",
-              "name": "South Bohemia research center of aquaculture and biodiversity of hydrocenoses",
-              "identifiers": [
-                {
-                  "identifier": "050jqn596",
-                  "scheme": "ror"
-                },
-                {
-                  "identifier": "grid.454762.6",
-                  "scheme": "grid"
-                }
-              ]
-            },
-            {
-              "id": "033n3pw66",
-              "name": "University of South Bohemia in České Budějovice",
-              "identifiers": [
-                {
-                  "identifier": "033n3pw66",
-                  "scheme": "ror"
-                },
-                {
-                  "identifier": "grid.14509.39",
-                  "scheme": "grid"
-                },
-                {
-                  "identifier": "0000 0001 2166 4904",
-                  "scheme": "isni"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "person_or_org": {
-            "type": "personal",
-            "name": "Ziaei, Mohommad Mehdi",
-            "given_name": "Mohommad Mehdi",
-            "family_name": "Ziaei"
-          },
-          "affiliations": [
-            {
-              "id": "033n3pw66",
-              "name": "University of South Bohemia in České Budějovice",
-              "identifiers": [
-                {
-                  "identifier": "033n3pw66",
-                  "scheme": "ror"
-                },
-                {
-                  "identifier": "grid.14509.39",
-                  "scheme": "grid"
-                },
-                {
-                  "identifier": "0000 0001 2166 4904",
-                  "scheme": "isni"
-                }
-              ]
-            },
-            {
-              "id": "050jqn596",
-              "name": "South Bohemia research center of aquaculture and biodiversity of hydrocenoses",
-              "identifiers": [
-                {
-                  "identifier": "050jqn596",
-                  "scheme": "ror"
-                },
-                {
-                  "identifier": "grid.454762.6",
-                  "scheme": "grid"
-                }
-              ]
-            }
-          ]
-        },
-        {
-          "person_or_org": {
-            "type": "personal",
-            "name": "Schmidt, Jacob Günther",
-            "given_name": "Jacob Günther",
-            "family_name": "Schmidt"
-          },
-          "affiliations": [
-            {
-              "id": "04qtj9h94",
-              "name": "Technical University of Denmark",
-              "identifiers": [
-                {
-                  "identifier": "04qtj9h94",
-                  "scheme": "ror"
-                },
-                {
-                  "identifier": "grid.5170.3",
-                  "scheme": "grid"
-                },
-                {
-                  "identifier": "0000 0001 2181 8870",
-                  "scheme": "isni"
-                }
-              ]
-            }
-          ]
-        }
-      ],
-      "dates": [
-        {
-          "date": "2025-10-31",
-          "type": {
-            "id": "available",
-            "title": {
-              "cs": "Datum zveřejnění",
-              "en": "Date Available"
-            }
-          },
-          "description": "The date the resource is made publicly available. May be a range.\nTo indicate the end of an embargo period, use Available."
-        },
-        {
-          "date": "2023-09-20/2023-12-12",
-          "type": {
-            "id": "collected",
-            "title": {
-              "cs": "Datum sběru",
-              "en": "Date Collected"
-            }
-          },
-          "description": "The date range."
-        }
-      ],
-      "subjects": [
-        {
-          "id": "ford:10201",
-          "subject": "Computer sciences, information science, bioinformathics",
-          "scheme": "FORD",
-          "props": {
-            "parents": "ford:10200",
-            "classification_code": "10201"
-          },
-          "identifiers": [
-            {
-              "identifier": "https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/10000/10200/10201",
-              "scheme": "url"
-            }
-          ]
-        },
-        {
-          "id": "ford:40103",
-          "subject": "Fishery",
-          "scheme": "FORD",
-          "props": {
-            "parents": "ford:40100",
-            "classification_code": "40103"
-          },
-          "identifiers": [
-            {
-              "identifier": "https://vocabs.ccmm.cz/registry/codelist/SubjectCategory/40000/40100/40103",
-              "scheme": "url"
-            }
-          ]
-        },
-        {
-          "subject": "computer vision"
-        },
-        {
-          "subject": "fish disease"
-        },
-        {
-          "subject": "aquaculture production"
-        },
-        {
-          "subject": "early warning system"
-        },
-        {
-          "subject": "Red mark syndrome"
-        },
-        {
-          "subject": "rainbow trout"
-        }
-      ],
-      "funding": [
-        {
-          "funder": {
-            "id": "00k4n6c32",
-            "name": "European Commission"
-          },
-          "award": {
-            "number": "871108"
-          }
-        },
-        {
-          "funder": {
-            "id": "037n8p820",
-            "name": "Ministry of Education Youth and Sports"
-          },
-          "award": {
-            "number": "LM2023038",
-            "title": {
-              "cs": "Jihočeské výzkumné centrum akvakultury a biodiverzity hydrocenóz"
-            }
-          }
-        }
-      ],
-      "resource_type": {
-        "id": "dataset",
-        "title": {
-          "cs": "Datová sada",
-          "en": "Dataset"
-        }
-      },
-      "languages": [
-        {
-          "id": "eng",
-          "title": {
-            "cs": "angličtina",
-            "en": "English"
-          }
-        }
-      ],
-      "rights": [
-        {
-          "id": "cc0-1.0",
-          "title": {
-            "cs": "Creative Commons Univerzální – Prohlášení o poskytnutí díla do veřejné domény",
-            "en": "Creative Commons Zero v1.0 Universal"
-          },
-          "description": {
-            "en": "CC0 waives copyright interest in a work you've created and dedicates it to the world-wide public domain. Use CC0 to opt out of copyright entirely and ensure your work has the widest reach."
-          },
-          "props": {
-            "url": "https://creativecommons.org/publicdomain/zero/1.0/",
-            "scheme": "spdx"
-          }
-        }
-      ]
-    },
-    "custom_fields": {},
-    "access": {
-      "record": "public",
-      "files": "public",
-      "embargo": {
-        "active": false,
-        "reason": null
-      },
-      "status": "open"
-    },
-    "files": {
-      "enabled": true,
-      "order": [],
-      "count": 7,
-      "total_bytes": 259655216605,
-      "entries": {
-        "Images from videos.zip": {
-          "id": "bf8cebfa-231a-4fe8-a068-b3764b4cdf2f",
-          "checksum": "md5:efa70c5a6dc61e3080e43cd30f545369",
-          "ext": "zip",
-          "size": 3422816353,
-          "mimetype": "application/zip",
-          "storage_class": "L",
-          "key": "Images from videos.zip",
-          "metadata": {},
-          "access": {
-            "hidden": false
-          },
-          "links": {
-            "self": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/Images%20from%20videos.zip",
-            "content": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/Images%20from%20videos.zip/content",
-            "container": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/Images%20from%20videos.zip/container"
-          }
-        },
-        "Images and annotations.zip": {
-          "id": "a1ac010e-1350-4350-9e44-e707fbe063f6",
-          "checksum": "md5:2a85ef7de741011b03bcb31dbc55ffe5",
-          "ext": "zip",
-          "size": 3848143100,
-          "mimetype": "application/zip",
-          "storage_class": "L",
-          "key": "Images and annotations.zip",
-          "metadata": {},
-          "access": {
-            "hidden": false
-          },
-          "links": {
-            "self": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/Images%20and%20annotations.zip",
-            "content": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/Images%20and%20annotations.zip/content",
-            "container": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/Images%20and%20annotations.zip/container"
-          }
-        },
-        "PIT-Tanks-Dates.xlsx": {
-          "id": "be372123-2aed-460b-92a3-32281d7dcde8",
-          "checksum": "md5:22f961cfc0ab50aeaec756427744cb73",
-          "ext": "xlsx",
-          "size": 17866,
-          "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-          "storage_class": "L",
-          "key": "PIT-Tanks-Dates.xlsx",
-          "metadata": {},
-          "access": {
-            "hidden": false
-          },
-          "links": {
-            "self": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/PIT-Tanks-Dates.xlsx",
-            "content": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/PIT-Tanks-Dates.xlsx/content"
-          }
-        },
-        "TANK_01.ZIP": {
-          "id": "f6e03f1b-82b3-43c5-88c1-cb98b58e5dff",
-          "checksum": "md5:dc64b5b5c01a3a9d575e8e3e3e3b9d9d",
-          "ext": "zip",
-          "size": 105042963838,
-          "mimetype": "application/zip",
-          "storage_class": "L",
-          "key": "TANK_01.ZIP",
-          "metadata": {},
-          "access": {
-            "hidden": false
-          },
-          "links": {
-            "self": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_01.ZIP",
-            "content": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_01.ZIP/content",
-            "container": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_01.ZIP/container"
-          }
-        },
-        "TANK_03.ZIP": {
-          "id": "7060db72-40d0-4700-8ec2-081f0ad83151",
-          "checksum": "md5:32017e57837f6584a449dfe7bbb291b5",
-          "ext": "zip",
-          "size": 123847232600,
-          "mimetype": "application/zip",
-          "storage_class": "L",
-          "key": "TANK_03.ZIP",
-          "metadata": {},
-          "access": {
-            "hidden": false
-          },
-          "links": {
-            "self": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_03.ZIP",
-            "content": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_03.ZIP/content",
-            "container": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_03.ZIP/container"
-          }
-        },
-        "TANK_20.ZIP": {
-          "id": "93bdc2cd-3ce8-4ae1-afe3-adb91e143131",
-          "checksum": "md5:c474481e55db56998fe8c92fe400168d",
-          "ext": "zip",
-          "size": 23494033194,
-          "mimetype": "application/zip",
-          "storage_class": "L",
-          "key": "TANK_20.ZIP",
-          "metadata": null,
-          "access": {
-            "hidden": false
-          },
-          "links": {
-            "self": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_20.ZIP",
-            "content": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_20.ZIP/content",
-            "container": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/TANK_20.ZIP/container"
-          }
-        },
-        "videos.xlsx": {
-          "id": "b6807d2a-d65f-4531-8037-76ab63b89ff6",
-          "checksum": "md5:260285b2f0bef50f2c938677b670653d",
-          "ext": "xlsx",
-          "size": 9654,
-          "mimetype": "application/vnd.openxmlformats-officedocument.spreadsheetml.sheet",
-          "storage_class": "L",
-          "key": "videos.xlsx",
-          "metadata": {},
-          "access": {
-            "hidden": false
-          },
-          "links": {
-            "self": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/videos.xlsx",
-            "content": "https://datarepo.eosc.cz/api/records/wfq68-5h855/files/videos.xlsx/content"
-          }
-        }
-      }
-    },
-    "media_files": {
-      "enabled": false,
-      "order": [],
-      "count": 0,
-      "total_bytes": 0,
-      "entries": {}
-    },
-    "status": "published",
-    "deletion_status": {
-      "is_deleted": false,
-      "status": "P"
-    },
-    "stats": {
-      "this_version": {
-        "views": 138,
-        "unique_views": 114,
-        "downloads": 410,
-        "unique_downloads": 252,
-        "data_volume": 11447954414336.0
-      },
-      "all_versions": {
-        "views": 187,
-        "unique_views": 160,
-        "downloads": 537,
-        "unique_downloads": 323,
-        "data_volume": 16480808329281.0
-      }
-    },
-    "$schema": "local://datasets-v1.1.0.json",
-    "state": "published",
-    "state_timestamp": "2026-10-29T13:52:44.630323+00:00"
   }
 ]
