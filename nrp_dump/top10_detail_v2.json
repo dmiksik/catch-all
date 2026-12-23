@@ -820,16 +820,16 @@
       "this_version": {
         "views": 16,
         "unique_views": 15,
-        "downloads": 591,
-        "unique_downloads": 440,
-        "data_volume": 180680389912643.0
+        "downloads": 605,
+        "unique_downloads": 448,
+        "data_volume": 191519372322528.0
       },
       "all_versions": {
         "views": 16,
         "unique_views": 15,
-        "downloads": 591,
-        "unique_downloads": 440,
-        "data_volume": 180680389912643.0
+        "downloads": 605,
+        "unique_downloads": 448,
+        "data_volume": 191519372322528.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -5190,7 +5190,7 @@
   {
     "id": "xb22g-pvp16",
     "created": "2026-12-22T11:01:11.070472+00:00",
-    "updated": "2026-12-22T11:01:11.260240+00:00",
+    "updated": "2026-12-22T18:02:39.801094+00:00",
     "links": {
       "self": "https://datarepo.eosc.cz/api/datasets/xb22g-pvp16",
       "self_html": "https://datarepo.eosc.cz/datasets/records/xb22g-pvp16",
@@ -5226,7 +5226,7 @@
       "requests": "https://datarepo.eosc.cz/api/requests/?topic=record:xb22g-pvp16",
       "applicable-requests": "https://datarepo.eosc.cz/api/requests/applicable?topic=record:xb22g-pvp16"
     },
-    "revision_id": 5,
+    "revision_id": 8,
     "parent": {
       "id": "3j4cy-bmq49",
       "access": {
@@ -5364,7 +5364,10 @@
             "name": "Czech Science Foundation"
           },
           "award": {
-            "number": "23-07633K"
+            "number": "23-07633K",
+            "title": {
+              "cs": "Unveiling the principles of solar magneto-convection"
+            }
           }
         }
       ],
@@ -5824,18 +5827,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 2,
-        "unique_views": 1,
-        "downloads": 0,
-        "unique_downloads": 0,
-        "data_volume": 0.0
+        "views": 9,
+        "unique_views": 6,
+        "downloads": 16,
+        "unique_downloads": 16,
+        "data_volume": 701214858902.0
       },
       "all_versions": {
-        "views": 2,
-        "unique_views": 1,
-        "downloads": 0,
-        "unique_downloads": 0,
-        "data_volume": 0.0
+        "views": 9,
+        "unique_views": 6,
+        "downloads": 16,
+        "unique_downloads": 16,
+        "data_volume": 701214858902.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -7079,15 +7082,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 46,
-        "unique_views": 43,
+        "views": 49,
+        "unique_views": 46,
         "downloads": 187,
         "unique_downloads": 183,
         "data_volume": 5697937528947.0
       },
       "all_versions": {
-        "views": 46,
-        "unique_views": 43,
+        "views": 49,
+        "unique_views": 46,
         "downloads": 187,
         "unique_downloads": 183,
         "data_volume": 5697937528947.0
@@ -10105,18 +10108,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 250,
-        "unique_views": 221,
-        "downloads": 12846,
-        "unique_downloads": 1869,
-        "data_volume": 156143771680388.0
+        "views": 264,
+        "unique_views": 235,
+        "downloads": 13605,
+        "unique_downloads": 2034,
+        "data_volume": 163223110289707.0
       },
       "all_versions": {
-        "views": 465,
-        "unique_views": 407,
-        "downloads": 19423,
-        "unique_downloads": 3301,
-        "data_volume": 199671464651342.0
+        "views": 479,
+        "unique_views": 421,
+        "downloads": 20262,
+        "unique_downloads": 3542,
+        "data_volume": 208071852080449.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
