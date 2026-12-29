@@ -818,15 +818,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 19,
-        "unique_views": 18,
+        "views": 20,
+        "unique_views": 19,
         "downloads": 626,
         "unique_downloads": 460,
         "data_volume": 208548479222889.0
       },
       "all_versions": {
-        "views": 19,
-        "unique_views": 18,
+        "views": 20,
+        "unique_views": 19,
         "downloads": 626,
         "unique_downloads": 460,
         "data_volume": 208548479222889.0
@@ -3590,15 +3590,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 39,
-        "unique_views": 37,
+        "views": 40,
+        "unique_views": 38,
         "downloads": 267,
         "unique_downloads": 266,
         "data_volume": 8729612650540.0
       },
       "all_versions": {
-        "views": 39,
-        "unique_views": 37,
+        "views": 40,
+        "unique_views": 38,
         "downloads": 267,
         "unique_downloads": 266,
         "data_volume": 8729612650540.0
@@ -5169,18 +5169,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 30,
-        "unique_views": 29,
-        "downloads": 705,
-        "unique_downloads": 582,
-        "data_volume": 9095495004159.0
+        "views": 31,
+        "unique_views": 30,
+        "downloads": 712,
+        "unique_downloads": 589,
+        "data_volume": 9204851864172.0
       },
       "all_versions": {
-        "views": 30,
-        "unique_views": 29,
-        "downloads": 705,
-        "unique_downloads": 582,
-        "data_volume": 9095495004159.0
+        "views": 31,
+        "unique_views": 30,
+        "downloads": 712,
+        "unique_downloads": 589,
+        "data_volume": 9204851864172.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -5827,15 +5827,15 @@
     },
     "stats": {
       "this_version": {
-        "views": 15,
-        "unique_views": 12,
+        "views": 20,
+        "unique_views": 17,
         "downloads": 42,
         "unique_downloads": 42,
         "data_volume": 709864172822.0
       },
       "all_versions": {
-        "views": 15,
-        "unique_views": 12,
+        "views": 20,
+        "unique_views": 17,
         "downloads": 42,
         "unique_downloads": 42,
         "data_volume": 709864172822.0
@@ -7082,18 +7082,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 56,
-        "unique_views": 53,
-        "downloads": 189,
-        "unique_downloads": 184,
-        "data_volume": 5804396551327.0
+        "views": 59,
+        "unique_views": 54,
+        "downloads": 193,
+        "unique_downloads": 188,
+        "data_volume": 5900052837374.0
       },
       "all_versions": {
-        "views": 56,
-        "unique_views": 53,
-        "downloads": 189,
-        "unique_downloads": 184,
-        "data_volume": 5804396551327.0
+        "views": 59,
+        "unique_views": 54,
+        "downloads": 193,
+        "unique_downloads": 188,
+        "data_volume": 5900052837374.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
@@ -10108,18 +10108,18 @@
     },
     "stats": {
       "this_version": {
-        "views": 346,
-        "unique_views": 306,
-        "downloads": 33540,
-        "unique_downloads": 3757,
-        "data_volume": 407756360384416.0
+        "views": 356,
+        "unique_views": 315,
+        "downloads": 35265,
+        "unique_downloads": 3913,
+        "data_volume": 421696387378405.0
       },
       "all_versions": {
-        "views": 575,
-        "unique_views": 505,
-        "downloads": 40773,
-        "unique_downloads": 5752,
-        "data_volume": 462857674504608.0
+        "views": 586,
+        "unique_views": 515,
+        "downloads": 42528,
+        "unique_downloads": 5931,
+        "data_volume": 477606509391300.0
       }
     },
     "$schema": "local://datasets-v1.1.0.json",
